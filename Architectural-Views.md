@@ -73,7 +73,7 @@ The WMS then communicates with multiple containerized tools, that execute the di
 <img src="https://user-images.githubusercontent.com/74548852/224019828-857ed3ba-60d0-4b64-b1dc-becff46c2de0.png" alt= “Visualization Microservice” width="600">
 </div>
 
-...
+The Visualization Microservice is responsible for generating the visualization of the phylogenetic tree. This microservice is responsible for computing processes like the visualization and the filters.
 
 ### Downloader Microservice
 
@@ -81,4 +81,4 @@ The WMS then communicates with multiple containerized tools, that execute the di
 <img src="https://user-images.githubusercontent.com/74548852/224019632-3ed5b46e-cae6-4b18-a220-085c2eaffdb6.png" alt= “Downloader Microservice” width="600">
 </div>
 
-...
+The Downloader Microservice is responsible for downloading the output data produced by the other microservices. The output data can be in form of a visualization, a report, etc.
