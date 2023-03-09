@@ -1,7 +1,4 @@
-@ISEL
-
-Bachelor in Computer Science and Computer Engineering
-
-Project and Seminary
-
+@ISEL<br>
+Bachelor in Computer Science and Computer Engineering<br>
+Project and Seminary<br>
 Summer Semester of 2022/2023
