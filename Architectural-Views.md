@@ -21,7 +21,9 @@ The PHYLOViZ Web Platform is a modular web-based tool for phylogenetic analysis.
 
 Phylogenetic analysis is a process that involves a series of steps. The PHYLOViZ Web Platform provides a set of components that implement each of these steps. The components are organized in a pipeline that processes the input data and produces the output data.
 
-<!--Add diagram-->
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74548852/224015994-2d673db8-e006-428c-ae68-98404a2821bc.png" alt= “Phylogenetic Pipeline” width="600">
+</div>
 
 As shown in the diagram above, phylogenetic analysis is composed of the following steps:
 
@@ -37,13 +39,17 @@ As shown in the diagram above, phylogenetic analysis is composed of the followin
 
 The following diagram shows the data flow between the different components of the PHYLOViZ Web Platform.
 
-<!--Add diagram-->
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74548852/224016974-fc1b898e-b686-4aae-b05d-88a1c331462a.png" alt= “Data Flow” width="600">
+</div>
 
 As shown in the diagram above, the platform has several microservices that are responsible for different tasks. The microservices are organized in a pipeline that processes the input data and produces the output data. The pipeline is composed of the following microservices:
 
 ### Uploader Microservice
 
-<!--Add diagram-->
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74548852/224017570-e84c961b-576b-4a87-a6a7-a2269bda9106.png" alt= “Uploader Microservice” width="600">
+</div>
 
 The Uploader Microservice is responsible for uploading the input data to the platform. The input data can be in form of profiles, fasta files, snp files, etc. The Uploader Microservice receives the input data from the user and stores it in the database. The Uploader Microservice also generates metadata that identifies this data. 
 
@@ -51,7 +57,9 @@ The database that stores the input data needs to be capable of storing large amo
 
 ### Compute Microservice
 
-<!--Add diagram-->
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74548852/224017645-e23a9d24-a992-4a84-96ce-c5c267ff740b.png" alt= “Compute Microservice” width="600">
+</div>
 
 The Compute Microservice is responsible for processing the data uploaded by the Uploader Microservice. The Compute Microservice receives the metadata that identifies the input data and uses it to retrieve the input data from the database. This microservice is responsible for computing processes like the distance matrix computation and the phylogenetic inference.
 
@@ -61,12 +69,16 @@ The WMS then communicates with multiple containerized tools, that execute the di
 
 ### Visualization Microservice
 
-<!--Add diagram-->
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74548852/224017370-562513bf-8bba-417b-8497-19d7a6e52073.png" alt= “Visualization Microservice” width="600">
+</div>
 
 ...
 
 ### Downloader Microservice
 
-<!--Add diagram-->
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74548852/224017325-17ef6a2f-6c4c-452c-94dc-b2bf67013a76.png" alt= “Downloader Microservice” width="600">
+</div>
 
 ...
