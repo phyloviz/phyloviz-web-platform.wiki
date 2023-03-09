@@ -1,3 +1,9 @@
 # Welcome to the phyloviz-web-platform wiki!
 
-[User Experience](user-experience) - What the user can do in the app.
+> PHYLOViZ Web Platform is a modular web-based tool for phylogenetic analysis.
+
+This wiki provides information about:
+
+* [Architectural Views](architectural-views) - How the app is organized
+* [User Experience](user-experience) - What the user can do in the app
+* Authentication (*coming soon*) - How the user logs in
