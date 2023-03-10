@@ -1,19 +1,14 @@
 # Architectural Views
-
 > In this section, we describe the architecture of the PHYLOViZ Web Platform. We describe the different components of the tool and how they interact with each other.
-
-The PHYLOViZ Web Platform is a modular web-based tool for phylogenetic analysis. It is composed of a set of components that interact with each other to provide the user with a complete phylogenetic analysis experience.
 
 ## Table of Contents
 
-- [Architectural Views](#architectural-views)
-  - [Table of Contents](#table-of-contents)
-  - [Phylogenetic Pipeline](#phylogenetic-pipeline)
-  - [Data Flow](#data-flow)
-    - [Uploader Microservice](#uploader-microservice)
-    - [Compute Microservice](#compute-microservice)
-    - [Visualization Microservice](#visualization-microservice)
-    - [Downloader Microservice](#downloader-microservice)
+- [Phylogenetic Pipeline](#phylogenetic-pipeline)
+- [Data Flow](#data-flow)
+  - [Uploader Microservice](#uploader-microservice)
+  - [Compute Microservice](#compute-microservice)
+  - [Visualization Microservice](#visualization-microservice)
+  - [Downloader Microservice](#downloader-microservice)
 
 ---
 
@@ -61,7 +56,7 @@ The database that stores the input data needs to be capable of storing large amo
 <img src="https://user-images.githubusercontent.com/74548852/224020172-6969294c-90da-448e-8062-ee1f76dc4f66.png" alt= “Compute Microservice” width="600">
 </div>
 
-The Compute Microservice is responsible for processing the data uploaded by the Uploader Microservice. The Compute Microservice receives the metadata that identifies the input data and uses it to retrieve the input data from the database. This microservice is responsible for computing processes like the distance matrix computation and the phylogenetic inference.
+The Compute Microservice is responsible for all the heavy computing and processing of data. The Compute Microservice receives the metadata that identifies the input data and uses it to retrieve the input data from the database. This microservice is responsible for computing processes like the distance matrix computation, phylogenetic inference and executing the optimization algorithms on a tree visualization.
 
 This service uses a WMS (Workflow Management System) to manage the execution of the different workflows. This WMS can be implemented using the prototype [FLOWViZ](https://github.com/DIVA-IPL-Project/FLOWViZ), which uses the [Apache Airflow](https://airflow.apache.org/) framework, but this framework can be replaced by any other WMS in the future, if needed.
 
@@ -73,7 +68,10 @@ The WMS then communicates with multiple containerized tools, that execute the di
 <img src="https://user-images.githubusercontent.com/74548852/224019828-857ed3ba-60d0-4b64-b1dc-becff46c2de0.png" alt= “Visualization Microservice” width="600">
 </div>
 
-The Visualization Microservice is responsible for generating the visualization of the phylogenetic tree. This microservice is responsible for computing processes like the visualization and the filters.
+The Visualization Microservice is responsible for sending the visualization data of the phylogenetic tree to the user (coordinates) and applying the filters. Does not do any heavy computing, like optimization of the tree, that's the compute microservice's job.
+
+Any data the user sends relevant to the visualization is sent through here, for example:
+- The information of the drag of a particular node by the user, forcefully changing its coordinates. The visualization microservice receives this information and updates it in the database, in order for the compute microservice to see this change and compute from now on based on that. 
 
 ### Downloader Microservice
 
@@ -81,4 +79,4 @@ The Visualization Microservice is responsible for generating the visualization o
 <img src="https://user-images.githubusercontent.com/74548852/224019632-3ed5b46e-cae6-4b18-a220-085c2eaffdb6.png" alt= “Downloader Microservice” width="600">
 </div>
 
-The Downloader Microservice is responsible for downloading the output data produced by the other microservices. The output data can be in form of a visualization, a report, etc.
+The Downloader Microservice is responsible for downloading the output data produced by the other microservices. The output data can be in form of a visualization, a report, etc. In the case of the profile dataset this may be the actual previously uploaded file.
