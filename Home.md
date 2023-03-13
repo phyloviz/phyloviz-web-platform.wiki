@@ -5,5 +5,5 @@
 This wiki provides information about:
 
 * [Architectural Views](architectural-views) - How the app is organized
-* [User Experience](user-experience) - What the user can do in the app
+* [User Experience Project Structure Design](user-experience-project-structure-design) - The vision of what the user should be able to do in the app
 * Authentication (*coming soon*) - How the user logs in
