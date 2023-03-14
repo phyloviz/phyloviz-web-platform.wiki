@@ -1,4 +1,5 @@
 # User Experience Project Structure Design
+
 > In this section, we describe the user experience project structure design of the PHYLOViZ Web Platform. We describe the vision of what the user will be able to do within the app's project structure and what features are to be available.
 
 ## Table of Contents
@@ -19,7 +20,7 @@ Firstly, the user must create a project, give it a name, and upload the necessar
 A project file structure is shown to the user, first only having the initial uploaded files (profiles dataset).
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/12070060/223167209-5fc1af1f-bf92-4863-a6b4-28a20255b57e.png" alt= “” width="400">
+  <img src="https://user-images.githubusercontent.com/12070060/223167209-5fc1af1f-bf92-4863-a6b4-28a20255b57e.png" alt= “” width="400">
 </div>
 
 ## Computing and Visualizing
@@ -35,8 +36,8 @@ Clicking on the dataset box will show a list of options:
 When choosing the launch tree or calculate distance tree options, the project file structure will update as shown in the below images.
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/12070060/224327396-32a863d6-55b7-4b36-9947-e95416b7a149.png" alt= “” width="400">
-<img src="https://user-images.githubusercontent.com/12070060/223158016-71d14198-8881-4231-9e95-461f5b5102df.png" alt= “” width="400">
+  <img src="https://user-images.githubusercontent.com/12070060/224327396-32a863d6-55b7-4b36-9947-e95416b7a149.png" alt= “” width="400">
+  <img src="https://user-images.githubusercontent.com/12070060/223158016-71d14198-8881-4231-9e95-461f5b5102df.png" alt= “” width="400">
 </div>
 
 Just like the dataset box, clicking in any of the intermediate step boxes will show a list of options:
@@ -60,13 +61,13 @@ Just like the dataset box, clicking in any of the intermediate step boxes will s
 Whenever an option that calculates the tree coordinates is selected (this includes the launch tree options), a new Tree View box is created, possibly resulting in multiple views, even if the same algorithms were used.
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/12070060/224327704-d1913315-92f7-419f-83ce-3ff08de7bae3.png" alt= “” width="400">
+  <img src="https://user-images.githubusercontent.com/12070060/224327704-d1913315-92f7-419f-83ce-3ff08de7bae3.png" alt= “” width="400">
 </div>
 
 Each step is identified with the specific algorithm that was used. Provided the option to choose what algorithm is to be used for each step, this may result in multiple algorithms being used, and being appropriately organized in the project structure.
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/12070060/224327625-c35ead89-f5cc-479c-8721-832801a75cc1.png" alt= “” width="400">
+  <img src="https://user-images.githubusercontent.com/12070060/224327625-c35ead89-f5cc-479c-8721-832801a75cc1.png" alt= “” width="400">
 </div>
 
 # What's new - Main differences from PHYLOViZ ONLINE and PHYLOViZ (desktop version)

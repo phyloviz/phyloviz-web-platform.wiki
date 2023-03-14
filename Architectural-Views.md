@@ -1,4 +1,5 @@
 # Architectural Views
+
 > In this section, we describe the architecture of the PHYLOViZ Web Platform. We describe the different components of the tool and how they interact with each other.
 
 ## Table of Contents
@@ -17,7 +18,7 @@
 Phylogenetic analysis is a process that involves a series of steps. The PHYLOViZ Web Platform provides a set of components that implement each of these steps. The components are organized in a pipeline that processes the input data and produces the output data.
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/74548852/224020584-747e6f11-d4fb-49e8-8359-e1c8d37e4c2a.png" alt= “Phylogenetic Pipeline” width="600">
+  <img src="https://user-images.githubusercontent.com/74548852/224020584-747e6f11-d4fb-49e8-8359-e1c8d37e4c2a.png" alt= “Phylogenetic Pipeline” width="600">
 </div>
 
 As shown in the diagram above, phylogenetic analysis is composed of the following steps:
@@ -35,7 +36,7 @@ As shown in the diagram above, phylogenetic analysis is composed of the followin
 The following diagram shows the data flow between the different components of the PHYLOViZ Web Platform.
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/74548852/224018979-17aa3d75-8c28-49f4-a71b-5874cf38209d.png" alt= “Data Flow” width="600">
+  <img src="https://user-images.githubusercontent.com/74548852/224018979-17aa3d75-8c28-49f4-a71b-5874cf38209d.png" alt= “Data Flow” width="600">
 </div>
 
 As shown in the diagram above, the platform has several microservices that are responsible for different tasks. The microservices are organized in a pipeline that processes the input data and produces the output data. The pipeline is composed of the following microservices:
@@ -43,7 +44,7 @@ As shown in the diagram above, the platform has several microservices that are r
 ### Uploader Microservice
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/74548852/224020120-9b4c2103-ed82-491c-88a4-b72f64b02f70.png" alt= “Uploader Microservice” width="600">
+  <img src="https://user-images.githubusercontent.com/74548852/224020120-9b4c2103-ed82-491c-88a4-b72f64b02f70.png" alt= “Uploader Microservice” width="600">
 </div>
 
 The Uploader Microservice is responsible for uploading the input data to the platform. The input data can be in form of profiles, fasta files, snp files, etc. The Uploader Microservice receives the input data from the user and stores it in the database. The Uploader Microservice also generates metadata that identifies this data. 
@@ -53,7 +54,7 @@ The database that stores the input data needs to be capable of storing large amo
 ### Compute Microservice
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/74548852/224020172-6969294c-90da-448e-8062-ee1f76dc4f66.png" alt= “Compute Microservice” width="600">
+  <img src="https://user-images.githubusercontent.com/74548852/224020172-6969294c-90da-448e-8062-ee1f76dc4f66.png" alt= “Compute Microservice” width="600">
 </div>
 
 The Compute Microservice is responsible for all the heavy computing and processing of data. The Compute Microservice receives the metadata that identifies the input data and uses it to retrieve the input data from the database. This microservice is responsible for computing processes like the distance matrix computation, phylogenetic inference and executing the optimization algorithms on a tree visualization.
@@ -65,7 +66,7 @@ The WMS then communicates with multiple containerized tools, that execute the di
 ### Visualization Microservice
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/74548852/224019828-857ed3ba-60d0-4b64-b1dc-becff46c2de0.png" alt= “Visualization Microservice” width="600">
+  <img src="https://user-images.githubusercontent.com/74548852/224019828-857ed3ba-60d0-4b64-b1dc-becff46c2de0.png" alt= “Visualization Microservice” width="600">
 </div>
 
 The Visualization Microservice is responsible for sending the visualization data of the phylogenetic tree to the user (coordinates) and applying the filters. Does not do any heavy computing, like optimization of the tree, that's the compute microservice's job.
@@ -76,7 +77,7 @@ Any data the user sends relevant to the visualization is sent through here, for 
 ### Downloader Microservice
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/74548852/224019632-3ed5b46e-cae6-4b18-a220-085c2eaffdb6.png" alt= “Downloader Microservice” width="600">
+  <img src="https://user-images.githubusercontent.com/74548852/224019632-3ed5b46e-cae6-4b18-a220-085c2eaffdb6.png" alt= “Downloader Microservice” width="600">
 </div>
 
 The Downloader Microservice is responsible for downloading the output data produced by the other microservices. The output data can be in form of a visualization, a report, etc. In the case of the profile dataset this may be the actual previously uploaded file.
