@@ -17,6 +17,15 @@ As shown in the above image, we use the [Keycloak](https://www.keycloak.org/) se
 
 The Keycloak server serves as **authorization server** providing ...
 
+*(More details to be added)*
+
+## Authentication Process
 
 *(More details to be added)*
+
+## Configuration
+
+*(More details to be added)*
+
+
 
