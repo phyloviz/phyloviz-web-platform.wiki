@@ -5,7 +5,7 @@
 The authentication sequence is shown in the below image.
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74548852/224966403-46b6d311-e96d-42db-b89a-f07dbd0be698.png" alt= “Phylogenetic Pipeline” width="600">
+  <img src="https://user-images.githubusercontent.com/74548852/224966403-46b6d311-e96d-42db-b89a-f07dbd0be698.png" alt= “Authentication Sequence”>
 </div>
 
 *(More details to be added)*
