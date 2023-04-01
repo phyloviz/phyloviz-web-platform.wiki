@@ -8,8 +8,8 @@ This wiki provides information about:
 * [User Experience Project Structure Design](user-experience-project-structure-design)
 * [Architectural Views](architectural-views)
 * [Project Structure](project-structure)
- * [Backend](backend)
- * [Frontend](frontend)
+  * [Backend](backend)
+  * [Frontend](frontend)
 * [API Documentation](api-documentation)
 * [Authentication](authentication)
 
