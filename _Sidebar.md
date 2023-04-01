@@ -1,3 +1,4 @@
+* [Home](home)
 * [Introduction](introduction)
   * [Architectural Views](architectural-views)
   * [User Experience Project Structure Design](user-experience-project-structure-design)
