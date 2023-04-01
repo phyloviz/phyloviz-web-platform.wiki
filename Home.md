@@ -5,9 +5,9 @@
 This wiki provides information about:
 
 * [Introduction](introduction)
-* [User Experience Project Structure Design](user-experience-project-structure-design)
-* [Architectural Views](architectural-views)
-* [Project Structure](project-structure)
+  * [Architectural Views](architectural-views)
+  * [User Experience Project Structure Design](user-experience-project-structure-design)
+* [Architecture](architecture)
   * [Backend](backend)
   * [Frontend](frontend)
 * [API Documentation](api-documentation)
