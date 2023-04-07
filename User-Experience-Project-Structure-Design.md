@@ -5,11 +5,14 @@
 ## Table of Contents
 
 - [Creating a Project](#creating-a-project)
+- [Uploading Files](#uploading-files)
+- [Creating a Dataset](#creating-a-dataset)
 - [Computing and Visualizing](#computing-and-visualizing)
-  - [Profiles Dataset](#profiles-dataset)
+  - [Dataset](#dataset)
   - [Distance Matrix](#distance-matrix)
-  - [Inference Tree](#inference-tree)
+  - [Tree](#tree)
   - [Tree View](#tree-view)
+  - [Files](#files)
 - [Multiple Views and Algorithms](#multiple-views-and-algorithms)
 - [What's new - Main differences from PHYLOViZ ONLINE and PHYLOViZ (desktop version)](#whats-new---main-differences-from-phyloviz-online-and-phyloviz-desktop-version)
 
@@ -49,7 +52,7 @@ Notice below that the isolate data and typing data are linked.
 
 ## Computing and Visualizing
 
-### 
+### Dataset
 
 Clicking on the dataset will show a list of options:
 - **Launch Tree** - Launches a tree view, choosing an already existent tree or computing a new one and showing the tree view at the end.
@@ -57,44 +60,48 @@ Clicking on the dataset will show a list of options:
 - **Compute Tree** - Computes a tree, choosing from an existent distance matrix or computing a new one.
 - **View Typing Data** - View the typing data as a table.
 - **View Isolate Data** - View the isolate data as a table.
-- **Download** - Download the dataset as a file.
 
-When choosing the launch tree or calculate distance tree options, the project file structure will update as shown in the below images.
+When choosing the compute distance matrix, compute tree or launch tree options, the project file structure will update as shown in the below images.
 
-<div style="display: flex; align-items: center;">
-  <img src="https://user-images.githubusercontent.com/12070060/230635131-87dbfe9e-a333-4a20-bf9f-298de93bb9e6.png" alt= “” width="400" style="vertical-align: top;">
-  <img src="https://user-images.githubusercontent.com/12070060/230635359-84d57887-7a3f-472c-82d3-62c23af9b72c.png" alt= “” width="400" style="vertical-align: top;">
-  <img src="https://user-images.githubusercontent.com/12070060/230635518-db512112-3427-4362-b121-1d39cadb4860.png" alt= “” width="400" style="vertical-align: top;">
+<div align="center" vertical-align="top">
+  <img src="https://user-images.githubusercontent.com/12070060/230637536-d2ec68ca-c3d5-4aa3-a150-c598ecc02dc9.png" alt= “” width="400">
+  <img src="https://user-images.githubusercontent.com/12070060/230637588-baaf6d32-68fb-4da3-82b9-1a44eff81c6b.png" alt= “” width="400">
+  <img src="https://user-images.githubusercontent.com/12070060/230637626-914977c9-1534-449b-b77f-7a5006eb36cc.png" alt= “” width="400">
 </div>
 
-Just like the dataset box, clicking in any of the intermediate step boxes will show a list of options:
+
+Just like the dataset, clicking in any of the resources will show a list of options:
 
 ### Distance Matrix
 - **View** - View the distance matrix. Multiple view options may be available (table view, heatmap view).
-- **Calculate inference tree** - Calculates the inference tree, which is the next step.
+- **Compute tree** - Computes a tree, which is the next step.
 - **Launch tree** - Go through the rest of the computational steps (calculate inference tree, calculate coordinates) and show the tree at the end.
 - **Download** - Download the distance matrix as a file.
 
-### Inference Tree
-- **View** - View the inference tree. Multiple view options may be available.
-- **Calculate tree coordinates** - Calculates the tree coordinates, which is the next step.
-- **Launch tree** - Go through the rest of the computational steps (calculate coordinates) and show the graph tree at the end.
-- **Download** - Download the inference tree as a file.
+### Tree
+- **View** - View the tree. Multiple view options may be available.
+- **Launch tree** - Compute and show a tree view.
+- **Download** - Download the tree as a file.
 
 ### Tree View
-- **View** - View the tree. Multiple view options and layouts may be available.
+- **View** - View the tree view (in the specified layout, with filters, etc).
+
+### Files
+Clicking a file (typing or isolate data) shows options too:
+- **View** - View the data in a table.
+- **Download** - Download the file.
 
 ## Multiple Views and Algorithms
-Whenever an option that calculates the tree coordinates is selected (this includes the launch tree options), a new Tree View box is created, possibly resulting in multiple views, even if the same algorithms were used.
+Whenever an option that computes a tree view is selected, a new Tree View is created, possibilitating multiple views even if the same tree was used. Notice in the image below that there is only one existing tree, but multiple views.
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/12070060/224327704-d1913315-92f7-419f-83ce-3ff08de7bae3.png" alt= “” width="400">
+  <img src="https://user-images.githubusercontent.com/12070060/230640802-48083caa-1ca7-407c-a644-ea00d5486816.png" alt= “” width="400">
 </div>
 
-Each step is identified with the specific algorithm that was used. Provided the option to choose what algorithm is to be used for each step, this may result in multiple algorithms being used, and being appropriately organized in the project structure.
+Each resource is identified with a source specifying how it was loaded into the dataset; might be by computation/algorithm or by direct upload e.g. newick file. Also, provided the option to choose what algorithm is to be used for each step, this may result in multiple algorithms being used, and being appropriately organized in the project structure.
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/12070060/224327625-c35ead89-f5cc-479c-8721-832801a75cc1.png" alt= “” width="400">
+  <img src="https://user-images.githubusercontent.com/12070060/230641742-ea7530c8-fad7-40c6-8e2a-4e8782e5f3e0.png" alt= “” width="400">
 </div>
 
 # What's new - Main differences from PHYLOViZ ONLINE and PHYLOViZ (desktop version)
