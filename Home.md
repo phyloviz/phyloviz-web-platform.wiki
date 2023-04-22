@@ -10,5 +10,4 @@ This wiki provides information about:
   * [Frontend](frontend)
 * [API Documentation](api-documentation)
 * [Authentication](authentication)
-* [Related Technologies](related-technologies)
 
