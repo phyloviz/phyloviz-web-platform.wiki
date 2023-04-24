@@ -1,4 +1,4 @@
-# PHYLOViZ Web Platform 🧬
+# PHYLOViZ Web Platform
 * [Home](home)
 * [Introduction](introduction)
   * [Architectural Views](architectural-views)
