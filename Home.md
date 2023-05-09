@@ -3,11 +3,14 @@
 This wiki provides information about:
 
 * [Introduction](introduction)
-  * [Architectural Views](architectural-views)
-  * [User Experience Project Structure Design](user-experience-project-structure-design)
+  * [Requirements](requirements)
+  * [Use Cases](use-cases)
 * [Architecture](architecture)
   * [Backend](backend)
   * [Frontend](frontend)
 * [API Documentation](api-documentation)
 * [Authentication](authentication)
+* [Data Model](data-model)
+* [Deployment](deployment)
+
 
