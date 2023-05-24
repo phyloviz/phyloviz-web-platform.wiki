@@ -1,3 +1,5 @@
+# Welcome to the PHYLOViZ Web Platform Wiki!
+
 > PHYLOViZ Web Platform is a modular web-based tool for phylogenetic analysis.
 
 This wiki provides information about:
