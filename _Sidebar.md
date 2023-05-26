@@ -1,12 +1,14 @@
 # PHYLOViZ Web Platform
-* [Home](home)
-* [Introduction](introduction)
-  * [Requirements](requirements)
-  * [Use Cases](use-cases)
-* [Architecture](architecture)
-  * [Backend](backend)
-  * [Frontend](frontend)
-* [API Documentation](api-documentation)
-* [Authentication](authentication)
-* [Data Model](data-model)
-* [Deployment](deployment)
+- [Home](home)
+- [Getting Started](getting-started)
+- [Usage Guide](usage-guide)
+- [Testing](testing)
+- [Deployment](deployment)
+
+## Documentation and Support
+- [API Documentation](api-documentation)
+- [Authentication](authentication)
+
+## Additional Information
+- [Roadmap](roadmap)
+- [Data Model](data-model)
