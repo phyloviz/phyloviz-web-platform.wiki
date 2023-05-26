@@ -27,9 +27,8 @@ You can access the project and any existing projects by clicking on the "Open Pr
 
 With your project open, you can navigate to the "Upload Files" section to upload files from your local machine to the project. Follow these steps to upload files:
 
-1. Open your project;
-2. Navigate to the "Upload Files" page;
-3. Select and upload your data files.
+1. Navigate to the "Upload Files" page;
+2. Select and upload your data files.
 
 Once the upload is complete, the files will appear in the project structure and can be included in datasets.
 
@@ -37,13 +36,12 @@ Once the upload is complete, the files will appear in the project structure and 
 
 After uploading your files, you can create datasets for analysis. Follow these steps to create a dataset:
 
-1. Open your project and navigate to the project page.
-2. Select the "Dataset Management" section.
-3. Click on the "Create Dataset" button.
-4. Specify the dataset name, description, and choose the files to include in the dataset.
-5. Click "Create Dataset" to create your dataset.
+1. Navigate to the "Create Dataset" page.
+2. Fill in the dataset details, such as the name and description;
+3. Choose the files to include in the dataset;
+4. Click "Create Dataset" to create your dataset.
 
-With your dataset created, you can proceed to perform phylogenetic analysis.
+With your dataset created, you can proceed to perform phylogenetic analysis tasks.
 
 ## Performing Phylogenetic Analysis
 
