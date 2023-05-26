@@ -7,10 +7,10 @@ Welcome to the "Getting Started" guide for the PHYLOViZ Web Platform! This guide
 To get started, you'll need to create an account on the PHYLOViZ Web Platform.
 Follow these steps to create your account:
 
-1. Go to the platform's homepage at [web.phyloviz.net](web.phyloviz.net).
-2. Click on the "Login" button, and then the "Sign Up" button, to begin the registration process (you can also sign in with your Google or GitHub account).
-3. Provide your email address and create a strong password for your account.
-4. Complete any additional registration fields as required.
+1. Go to the platform's homepage at [web.phyloviz.net](web.phyloviz.net);
+2. Click on the "Login" button, and then the "Sign Up" button, to begin the registration process (you can also sign in with your Google or GitHub account);
+3. Provide your email address and create a strong password for your account;
+4. Complete any additional registration fields as required;
 5. Click "Sign Up" to create your account.
 
 Congratulations! You now have are authenticated on the PHYLOViZ Web Platform.
@@ -33,8 +33,8 @@ By utilizing the navigation features and exploring these different sections of t
 
 To start working with your data, you'll need to create a new project. Follow these steps:
 
-1. From the homepage or the navigation bar, click on "New Project".
-2. Fill in the project details, such as the name and description.
+1. From the homepage or the navigation bar, click on "New Project";
+2. Fill in the project details, such as the name and description;
 3. Click "Create Project" to create your project.
 
 Congratulations! You have successfully created your first project on the PHYLOViZ Web Platform.
