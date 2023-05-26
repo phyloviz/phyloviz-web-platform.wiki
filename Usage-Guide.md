@@ -15,8 +15,8 @@ Welcome to the "Usage Guide" for the PHYLOViZ Web Platform! This guide will prov
 
 To get started with your analysis, you need to create a project. A project serves as a container for your datasets, analyses, and visualizations. Follow these steps to create a new project:
 
-1. From the homepage or the navigation bar, click on "New Project".
-2. Fill in the project details, such as the name and description.
+1. From the homepage or the navigation bar, click on "New Project";
+2. Fill in the project details, such as the name and description;
 3. Click "Create Project" to create your project.
 
 Upon creating a project, you will be redirected to the project page, where you can begin uploading files, creating your datasets and performing your phylogenetic analysis tasks. This page serves as the central hub for managing and organizing your project-specific data and analyses.
@@ -25,12 +25,13 @@ You can access the project and any existing projects by clicking on the "Open Pr
 
 ## Uploading Files
 
-The PHYLOViZ Web Platform supports various data formats for uploading genetic or epidemiological datasets. Follow these steps to upload your files:
+With your project open, you can navigate to the "Upload Files" section to upload files from your local machine to the project. Follow these steps to upload files:
 
-1. Open your project by clicking on the "Open Project" button.
-2. Navigate to the project page and select the "File Upload" section.
-3. Click on the "Upload Files" button to select and upload your data files.
-4. Once the upload is complete, your files will be available for creating datasets.
+1. Open your project;
+2. Navigate to the "Upload Files" page;
+3. Select and upload your data files.
+
+Once the upload is complete, the files will appear in the project structure and can be included in datasets.
 
 ## Creating Datasets
 
