@@ -15,8 +15,6 @@ Welcome to the "Usage Guide" for the PHYLOViZ Web Platform! This guide will prov
 
 To get started with your analysis, you need to create a project. A project serves as a container for your datasets, analyses, and visualizations. Follow these steps to create a new project:
 
-### Creating a Project
-
 1. From the homepage or the navigation bar, click on "New Project".
 2. Fill in the project details, such as the name and description.
 3. Click "Create Project" to create your project.
@@ -29,8 +27,6 @@ You can access the project and any existing projects by clicking on the "Open Pr
 
 The PHYLOViZ Web Platform supports various data formats for uploading genetic or epidemiological datasets. Follow these steps to upload your files:
 
-### Uploading Files
-
 1. Open your project by clicking on the "Open Project" button.
 2. Navigate to the project page and select the "File Upload" section.
 3. Click on the "Upload Files" button to select and upload your data files.
@@ -39,8 +35,6 @@ The PHYLOViZ Web Platform supports various data formats for uploading genetic or
 ## Creating Datasets
 
 After uploading your files, you can create datasets for analysis. Follow these steps to create a dataset:
-
-### Creating Datasets
 
 1. Open your project and navigate to the project page.
 2. Select the "Dataset Management" section.
@@ -54,8 +48,6 @@ With your dataset created, you can proceed to perform phylogenetic analysis.
 
 The platform offers a range of powerful tools for performing phylogenetic analysis on your datasets. Follow these steps to perform a phylogenetic analysis:
 
-### Performing Phylogenetic Analysis
-
 1. Open your project and navigate to the project page.
 2. Select the "Analysis" section.
 3. Choose the appropriate analysis tool based on your requirements, such as "Phylogenetic Tree Construction" or "Population Structure Analysis."
@@ -67,8 +59,6 @@ The platform offers a range of powerful tools for performing phylogenetic analys
 
 The PHYLOViZ Web Platform provides a variety of visualization options to explore and interpret your data. Follow these steps to visualize your data:
 
-### Visualizing Data
-
 1. Open your project and navigate to the project page.
 2. Select the "Visualization" section.
 3. Choose the type of visualization you want to create, such as "Phylogenetic Tree Visualization" or "Heatmap Visualization."
@@ -77,11 +67,7 @@ The PHYLOViZ Web Platform provides a variety of visualization options to explore
 
 ## Other Tools and Features
 
-
-
 The platform also offers additional tools and features to enhance your analysis and interpretation. Some of the notable features include:
-
-### Other Tools and Features
 
 - **Data Filtering and Subsetting**: Apply filters and subsets to focus on specific subsets of data for analysis.
 - **Comparative Analysis**: Compare multiple datasets or analysis results to identify similarities and differences.
