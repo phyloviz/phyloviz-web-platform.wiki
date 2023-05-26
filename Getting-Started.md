@@ -47,7 +47,7 @@ Upon creating a project, you can access it and any existing projects by clicking
 
 Congratulations once again! You have now set up your account, explored the platform's interface, and created your first project. You are ready to dive deeper into the advanced features and functionalities offered by the PHYLOViZ Web Platform.
 
-Continue your journey by exploring the ["Usage Guide"](usage-guide) section of this wiki, where you will find in-depth information on data analysis, visualization options, and advanced tools. This guide will empower you to leverage the full potential of the PHYLOViZ Web Platform and make informed decisions based on your genetic or epidemiological data.
+Continue your journey by exploring the [Usage Guide](usage-guide) section of this wiki, where you will find in-depth information on data analysis, visualization options, and advanced tools. This guide will empower you to leverage the full potential of the PHYLOViZ Web Platform and make informed decisions based on your genetic or epidemiological data.
 
 If you encounter any issues or have further questions, please don't hesitate to reach out to our support team or refer to the relevant sections of this wiki.
 
