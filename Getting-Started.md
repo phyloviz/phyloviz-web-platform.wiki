@@ -19,27 +19,17 @@ Congratulations! You now have are authenticated on the PHYLOViZ Web Platform.
 
 Once you have logged in to the platform, familiarize yourself with the interface to make the most of its features. Here's a brief overview of the key elements:
 
-1. **Navigation Bar**: Located at the top of the page, the navigation bar provides quick access to different sections of the platform, including Home, Analysis, Visualization, and Data Management.
+1. ...
 
-2. **Dashboard**: The dashboard is your central hub for managing projects, data sets, and analysis results. It provides an overview of your recent activity and allows you to quickly navigate to different sections.
+## Creating your first Project
 
-3. **Project Management**: The platform allows you to create and manage multiple projects. Each project acts as a container for your data sets, analyses, and visualizations. Learn how to create and manage projects in the dedicated section of this wiki.
+To start working with your data, you need to import create a new project.
 
-4. **Data Import**: The PHYLOViZ Web Platform supports various data formats for importing your genetic or epidemiological data. Learn how to import your data sets and ensure they are properly formatted for analysis.
-
-## Importing Data
-
-To start working with your data, you need to import it into the platform. Follow these steps to import your data sets:
-
-1. From the dashboard, select the project where you want to import the data.
-2. Navigate to the "Data Management" section.
-3. Click on the "Import Data" button to initiate the data import wizard.
-4. Follow the wizard's instructions to upload your data files, specify the data format, and map the fields correctly.
-5. Once the import is complete, your data sets will be available for analysis and visualization within the selected project.
+...
 
 ## Next Steps
 
-Congratulations! You have successfully set up your account, explored the platform's interface, and imported your data. You are now ready to dive into the advanced features and functionalities offered by the PHYLOViZ Web Platform.
+Congratulations! You have successfully set up your account, explored the platform's interface, created a project and a dataset. You are now ready to dive into the advanced features and functionalities offered by the PHYLOViZ Web Platform.
 
 Continue your journey by exploring the "Usage Guide" section of this wiki, where you will find in-depth information on data analysis, visualization options, and advanced tools. This guide will empower you to leverage the full potential of the PHYLOViZ Web Platform and make informed decisions based on your genetic or epidemiological data.
 
