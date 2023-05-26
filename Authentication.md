@@ -1,62 +1,69 @@
 # Authentication
 
-> In this section, we describe the authentication process for the PHYLOViZ Web Platform.
+> This section provides an overview of the authentication process for the PHYLOViZ Web Platform, highlighting the key components and steps involved.
 
-The authentication sequence is shown in the below image.
+The authentication sequence is depicted in the following image:
+
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74548852/224966403-46b6d311-e96d-42db-b89a-f07dbd0be698.png" alt=“Authentication Sequence”>
+  <img src="https://user-images.githubusercontent.com/74548852/224966403-46b6d311-e96d-42db-b89a-f07dbd0be698.png" alt="Authentication Sequence">
 </div>
 
 ## Keycloak
 
-As shown in the above image, we use the [Keycloak](https://www.keycloak.org/) server to authenticate the users. The Keycloak is an open source software product to allow single sign-on with Identity and Access Management aimed at modern applications and services. It is configured to use the [OpenID Connect](https://openid.net/connect/) protocol. 
+For user authentication, the PHYLOViZ Web Platform utilizes the [Keycloak](https://www.keycloak.org/) server. Keycloak is an open-source software product that enables single sign-on with Identity and Access Management capabilities. It is configured to use the [OpenID Connect](https://openid.net/connect/) protocol.
 
 <div align="center">
-  <img src="https://www.xpand-it.com/wp-content/uploads/2020/06/Keycloak-logo.png" alt=“Keycloak”>
+  <img src="https://www.xpand-it.com/wp-content/uploads/2020/06/Keycloak-logo.png" alt="Keycloak">
 </div>
 
-Keycloak is an open-source Identity and Access Management (IAM) solution that provides features such as authentication, authorization, and user management. It supports various protocols such as OAuth2, OpenID Connect, and SAML for authentication and authorization.
+Keycloak serves as the Identity and Access Management (IAM) solution for the platform, providing authentication, authorization, and user management features. It supports various protocols such as OAuth2, OpenID Connect, and SAML.
 
-In the context of this application, Keycloak acts as an OpenID identity provider that authenticates users and issues access tokens that can be used to access protected resources.
+In the context of the PHYLOViZ Web Platform, Keycloak acts as the OpenID identity provider. It authenticates users and issues access tokens, which are used to access protected resources.
 
 ## Gateway
 
-Spring Cloud Gateway is used as an OpenID client, that will authenticate users using Keycloak's OIDC capabilities. Once the user is authenticated, Spring Cloud Gateway will use the Access Token received from Keycloak to forward requests to the appropriate microservice.
+The platform uses Spring Cloud Gateway as an OpenID client. Spring Cloud Gateway leverages Keycloak's OIDC capabilities to authenticate users. Once a user is authenticated, Spring Cloud Gateway utilizes the received access token from Keycloak to forward requests to the appropriate microservice.
 
 ## Microservices
 
-The microservices, as OpenID resource servers, will validate the Access Token received from Spring Cloud Gateway to ensure that the user is authorized to access the requested resource.
+The microservices in the platform act as OpenID resource servers. They validate the access token received from Spring Cloud Gateway to ensure that the user is authorized to access the requested resource.
 
 ## Authentication Process
 
-The following is a high-level overview of the authentication process:
+The authentication process follows these high-level steps:
 
 1. The user sends a request to access a protected resource.
 2. Spring Cloud Gateway intercepts the request and redirects the user to Keycloak's login page.
 3. The user enters their credentials on Keycloak's login page and submits the form.
-4. Keycloak authenticates the user and generates an Access Token, which includes the user's identity and authorization information.
-5. Keycloak sends the Access Token back to Spring Cloud Gateway through User-Agent redirection.
-6. Spring Cloud Gateway receives the Access Token and stores it in a session cookie.
-7. Spring Cloud Gateway forward the request to the appropriate microservice and relays the Access Token.
-8. The microservice receives the request and validates the Access Token via introspection to ensure that the user is authorized to access the requested resource.
-9. If the Access Token is valid, the microservice processes the request and sends a response back to Spring Cloud Gateway.
+4. Keycloak authenticates the user and generates an access token, which contains the user's identity and authorization information.
+5. Keycloak sends the access token back to Spring Cloud Gateway through User-Agent redirection.
+6. Spring Cloud Gateway receives the access token and stores it in a session cookie.
+7. Spring Cloud Gateway forwards the request, along with the access token, to the appropriate microservice.
+8. The microservice receives the request and validates the access token through introspection, ensuring that the user is authorized to access the requested resource.
+9. If the access token is valid, the microservice processes the request and sends a response back to Spring Cloud Gateway.
 10. Spring Cloud Gateway receives the response and forwards it back to the user.
 
 ## Configuration
 
-Our repo includes a keycloak config containing the client and providers required, but, since secrets are not included, you must configure them yourselves.
-
-To do so, follow these steps:
+To configure the authentication components, follow these steps:
 
 ### Configure the Keycloak Server:
 
-1. Login to the Keycloak server administration console
-2. Navigate to the realm where you want to create the client
-3. Click on "Clients" in the left-hand menu
-4. Select the "phyloviz-web-platform-client" client
-5. In the "Credentials" tab, press save, regenerate and then copy the "Secret" value to your clipboard.
+1. Log in to the Keycloak server administration console.
+2. Navigate to the realm where you want to create the client.
+3. Click on "Clients" in the left-hand menu.
+4. Select the "phyloviz-web-platform-client" client.
+5. In the "Credentials" tab, click "Save", "Regenerate Secret", and then copy the "Secret" value to your clipboard.
 
-### Configure the Spring Gateway and Microservices
+### Configure the Spring Gateway and Microservices:
 
 1. Open the `application.yml` file in each microservice and the gateway.
-2. Replace the `client-secret` property with the "Secret" from your clipboard.
+2. Replace the `client-secret` property with the "Secret" value from your clipboard.
+
+By following these configuration steps, you will ensure the proper setup of the Keycloak server, Spring Cloud Gateway
+
+, and microservices for authentication within the PHYLOViZ Web Platform.
+
+Please note that the repository includes a Keycloak configuration file containing the required client and provider configurations. However, you must configure the secrets yourself, as they are not included in the repository.
+
+Ensure that you properly secure the secrets and follow best practices for managing sensitive information.
