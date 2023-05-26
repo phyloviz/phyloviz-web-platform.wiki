@@ -8,7 +8,7 @@ Welcome to the official wiki of the PHYLOViZ Web Platform! This wiki serves as a
 
 ## Sections
 
-### Getting Started
+### [Getting Started](./getting-started)
 
 The "Getting Started" section is the perfect place to begin your journey with the PHYLOViZ Web Platform. Here, you will find step-by-step instructions on how to set up your account, navigate the interface, and import your data. We'll guide you through the initial setup process and ensure you have a solid foundation to work from.
 
