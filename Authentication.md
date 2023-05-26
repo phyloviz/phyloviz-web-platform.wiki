@@ -1,6 +1,6 @@
 # Authentication
 
-> This section provides an overview of the authentication process for the PHYLOViZ Web Platform, highlighting the key components and steps involved.
+Welcome to the Authentication guide of the PHYLOViZ Web Platform documentation! Here, we provide an overview of the authentication process and components used within the platform. Authentication plays a crucial role in securing access to the platform and its resources, ensuring that only authorized users can interact with the system.
 
 The authentication sequence is depicted in the following image:
 
