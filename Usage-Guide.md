@@ -21,7 +21,9 @@ To get started with your analysis, you need to create a project. A project serve
 2. Fill in the project details, such as the name and description.
 3. Click "Create Project" to create your project.
 
-Once your project is created, you can begin uploading files and creating datasets.
+Upon creating a project, you will be redirected to the project page, where you can begin uploading files, creating your datasets and performing your phylogenetic analysis tasks. This page serves as the central hub for managing and organizing your project-specific data and analyses.
+
+Upon creating a project, you can access it and any existing projects by clicking on the "Open Project" button. This button will redirect you to the list of available projects. From there, you can select and open the desired project to access its respective project page.
 
 ## Uploading Files
 
