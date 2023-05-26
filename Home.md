@@ -6,6 +6,8 @@
 
 Welcome to the official wiki of the PHYLOViZ Web Platform! This wiki serves as a comprehensive resource to help you understand and utilize the functionalities of our platform effectively. Whether you're a new user or a seasoned expert, this wiki is designed to provide you with all the necessary information to get started, troubleshoot issues, and explore advanced features.
 
+If you want to delve deeper into the project, we invite you to explore the project's final report, available [here](https://github.com/bodybuilders-team/phyloviz-web-platform/blob/master/docs/report.pdf). This report offers detailed insights into the development process, methodologies used, and the overall architecture of the PHYLOViZ Web Platform.
+
 ## Sections
 
 ### [Getting Started](getting-started)
