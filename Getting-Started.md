@@ -4,12 +4,14 @@ Welcome to the "Getting Started" guide for the PHYLOViZ Web Platform! This guide
 
 ## Account Creation
 
-To get started, you'll need to create an account on the PHYLOViZ Web Platform. Follow these steps to create your account:
+To get started, you'll need to create an account on the PHYLOViZ Web Platform.
+Follow these steps to create your account:
 
-1. Go to the platform's homepage at [web.phyloviz.net](web.phyloviz.net).
-2. Click on the "Login" button to sign in, or, if you don't have an account, sign up.
-3. If you already have an account you can provide your credentials and sign in.
-4. If its your first time using the platform, you can sign in with your Google or GihHub account, or sign up directly in the platform, providing your email address and a strong password for your account.
+1. Go to the platform's homepage at [platform.example.com](platform.example.com).
+2. Click on the "Login" button, and then the "Sign Up" button, to begin the registration process (you can also sign in with your Google or GitHub account).
+3. Provide your email address and create a strong password for your account.
+4. Complete any additional registration fields as required.
+5. Click "Sign Up" to create your account.
 
 Congratulations! You now have are authenticated on the PHYLOViZ Web Platform.
 
