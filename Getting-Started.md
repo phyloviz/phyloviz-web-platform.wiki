@@ -1,6 +1,6 @@
 # Getting Started with the PHYLOViZ Web Platform
 
-Welcome to the "Getting Started" guide for the PHYLOViZ Web Platform! This guide will walk you through the initial steps to set up your account, navigate the platform's interface, and import your data. By following this guide, you'll have a solid foundation to start exploring the powerful features of the platform.
+Welcome to the Getting Started guide for the PHYLOViZ Web Platform! This guide will walk you through the initial steps to set up your account, navigate the platform's interface, and import your data. By following this guide, you'll have a solid foundation to start exploring the powerful features of the platform.
 
 ## Account Creation
 
