@@ -41,7 +41,7 @@ Congratulations! You have successfully created your first project on the PHYLOVi
 
 Upon creating a project, you will be redirected to the project page, where you can begin creating your datasets and performing your phylogenetic analysis tasks. This page serves as the central hub for managing and organizing your project-specific data and analyses.
 
-Additionally, if you have existing projects, you can access them by clicking on the "Open Project" button, which will take you directly to the respective project page.
+Upon creating a project, you can access it and any existing projects by clicking on the "Open Project" button. This button will redirect you to the list of available projects. From there, you can select and open the desired project to access its respective project page.
 
 ## Next Steps
 
