@@ -8,19 +8,19 @@ Welcome to the official wiki of the PHYLOViZ Web Platform! This wiki serves as a
 
 ## Sections
 
-### [Getting Started](./getting-started)
+### [Getting Started](getting-started)
 
 The "Getting Started" section is the perfect place to begin your journey with the PHYLOViZ Web Platform. Here, you will find step-by-step instructions on how to set up your account, navigate the interface, and import your data. We'll guide you through the initial setup process and ensure you have a solid foundation to work from.
 
-### Usage Guide
+### [Usage Guide](usage-guide)
 
 Once you've familiarized yourself with the basics, the "Usage Guide" section will help you dive deeper into the platform's features and functionalities. We'll cover various aspects such as data analysis, visualization options, and advanced tools available to enhance your experience. This section will empower you to leverage the full potential of the PHYLOViZ Web Platform.
 
-### Testing
+### [Testing](testing)
 
 The "Testing" section provides detailed information about the testing procedures and quality assurance of our platform. You'll learn about our rigorous testing methodologies, including automated testing, manual testing, and user acceptance testing. We take pride in delivering a reliable and robust platform, and this section will give you insights into our testing practices.
 
-### Deployment
+### [Deployment](deployment)
 
 If you're interested in deploying the PHYLOViZ Web Platform in your own environment, the "Deployment" section is where you'll find all the necessary guidance. We'll provide you with detailed instructions on how to set up the platform on various server configurations and address common deployment challenges. Whether you're deploying for a small team or a large organization, this section has got you covered.
 
@@ -28,10 +28,10 @@ If you're interested in deploying the PHYLOViZ Web Platform in your own environm
 
 In addition to the main sections mentioned above, our wiki offers several other resources to enhance your understanding and usage of the platform:
 
-- **Roadmap**: Stay informed about our future plans, upcoming features, and improvements to the PHYLOViZ Web Platform.
-- **API Documentation**: If you're a developer looking to integrate our platform with your systems, the API documentation provides all the necessary details.
-- **Authentication**: Learn about the authentication mechanisms used by the PHYLOViZ Web Platform to ensure secure access and protect your data.
-- **Data Model**: Gain insights into the underlying data model of the platform and understand how different data types are organized and processed.
+- [**API Documentation**](api-documentation): If you're a developer looking to integrate our platform with your systems, the API documentation provides all the necessary details.
+- [**Authentication**](authentication): Learn about the authentication mechanisms used by the PHYLOViZ Web Platform to ensure secure access and protect your data.
+- [**Roadmap**](roadmap): Stay informed about our future plans, upcoming features, and improvements to the PHYLOViZ Web Platform.
+- [**Data Model**](data-model): Gain insights into the underlying data model of the platform and understand how different data types are organized and processed.
 
 ## Contributing
 
