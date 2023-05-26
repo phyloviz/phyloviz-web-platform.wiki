@@ -45,14 +45,19 @@ With your dataset created, you can proceed to perform phylogenetic analysis task
 
 ## Performing Phylogenetic Analysis
 
-The platform offers a range of powerful tools for performing phylogenetic analysis on your datasets. Follow these steps to perform a phylogenetic analysis:
+The PHYLOViZ Web Platform provides a comprehensive set of powerful tools for performing phylogenetic analysis on your datasets. These tools allow you to gain insights into the evolutionary relationships and genetic diversity within your data. Here are some key operations available for dataset analysis:
 
-1. Open your project and navigate to the project page.
-2. Select the "Analysis" section.
-3. Choose the appropriate analysis tool based on your requirements, such as "Phylogenetic Tree Construction" or "Population Structure Analysis."
-4. Configure the analysis settings, including the input dataset, algorithms, and parameters.
-5. Start the analysis and monitor its progress.
-6. Once the analysis is complete, you can explore the results and visualize the findings.
+* **Compute Distance Matrices**: Calculate genetic distances between sequences or samples in your dataset. Distance matrices provide valuable information for constructing phylogenetic trees and analyzing genetic relatedness.
+
+* **Compute Phylogenetic Trees**: Construct phylogenetic trees based on the genetic relationships inferred from your dataset. Phylogenetic trees visualize the evolutionary branching patterns and help identify ancestral relationships among the sequences.
+
+* **Compute Tree Views**: Generate different views of the constructed phylogenetic trees to analyze and interpret the evolutionary relationships. This includes exploring different tree layouts, branch support values, and tree annotation options.
+
+These operations can be accessed and performed within the available options for your dataset. By utilizing these tools, you can gain a deeper understanding of the genetic relationships and evolutionary history present in your data.
+
+Please note that the specific operations and tools available may vary depending on the nature of your dataset and the features provided by the platform. Refer to the platform's documentation or consult the support team for detailed instructions on how to perform specific phylogenetic analysis tasks.
+
+Next, let's explore how you can visualize your data to gain further insights and interpretations.
 
 ## Visualizing Data
 
