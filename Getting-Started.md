@@ -29,18 +29,26 @@ Once you have logged in to the platform, you can easily navigate through the int
 
 By utilizing the navigation features and exploring these different sections of the interface, you can efficiently work with your data, manage projects, and access relevant resources.
 
-## Creating your first Project
+## Creating your First Project
 
-To start working with your data, you need to import create a new project.
+To start working with your data, you'll need to create a new project. Follow these steps:
 
-...
+1. From the homepage or the navigation bar, click on "New Project".
+2. Fill in the project details, such as the name and description.
+3. Click "Create Project" to create your project.
+
+Congratulations! You have successfully created your first project on the PHYLOViZ Web Platform.
+
+Upon creating a project, you will be redirected to the project page, where you can begin creating your datasets and performing your phylogenetic analysis tasks. This page serves as the central hub for managing and organizing your project-specific data and analyses.
+
+Additionally, if you have existing projects, you can access them by clicking on the "Open Project" button, which will take you directly to the respective project page.
 
 ## Next Steps
 
-Congratulations! You have successfully set up your account, explored the platform's interface, created a project and a dataset. You are now ready to dive into the advanced features and functionalities offered by the PHYLOViZ Web Platform.
+Congratulations once again! You have now set up your account, explored the platform's interface, and created your first project. You are ready to dive deeper into the advanced features and functionalities offered by the PHYLOViZ Web Platform.
 
 Continue your journey by exploring the "Usage Guide" section of this wiki, where you will find in-depth information on data analysis, visualization options, and advanced tools. This guide will empower you to leverage the full potential of the PHYLOViZ Web Platform and make informed decisions based on your genetic or epidemiological data.
 
-If you encounter any issues or have further questions, don't hesitate to reach out to our support team or consult the relevant sections of this wiki.
+If you encounter any issues or have further questions, please don't hesitate to reach out to our support team or refer to the relevant sections of this wiki.
 
 Happy exploring with the PHYLOViZ Web Platform!
