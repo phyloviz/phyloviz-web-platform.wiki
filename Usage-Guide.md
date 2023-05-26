@@ -9,7 +9,6 @@ Welcome to the "Usage Guide" for the PHYLOViZ Web Platform! This guide will prov
 3. [Creating Datasets](#creating-datasets)
 4. [Performing Phylogenetic Analysis](#performing-phylogenetic-analysis)
 5. [Visualizing Data](#visualizing-data)
-6. [Other Tools and Features](#advanced-tools-and-features)
 
 ## Creating a Project
 
@@ -59,29 +58,25 @@ Please note that the specific operations and tools available may vary depending 
 
 Next, let's explore how you can visualize your data to gain further insights and interpretations.
 
-## Visualizing Data
+## Visualizing Phylogenetic Data
 
-The PHYLOViZ Web Platform provides a variety of visualization options to explore and interpret your data. Follow these steps to visualize your data:
+In addition to performing phylogenetic analysis, the PHYLOViZ Web Platform offers robust visualization capabilities to explore and interpret your data. You can visualize various aspects of your phylogenetic data, including:
 
-1. Open your project and navigate to the project page.
-2. Select the "Visualization" section.
-3. Choose the type of visualization you want to create, such as "Phylogenetic Tree Visualization" or "Heatmap Visualization."
-4. Customize the visualization settings and select the dataset or analysis results to visualize.
-5. Generate the visualization and explore the patterns and relationships within your data.
+* **Typing Data:** Visualize the genetic typing information associated with your samples, such as allele profiles or sequence types.
 
-## Other Tools and Features
+* **Isolate Data:** Explore individual isolates or samples within your dataset and visualize their attributes, such as metadata or genetic characteristics. This enables a detailed examination of specific samples and their relationships.
 
-The platform also offers additional tools and features to enhance your analysis and interpretation. Some of the notable features include:
+* **Distance Matrices:** Visualize distance matrices, which represent the genetic distances between pairs of samples in your dataset. Distance matrices provide a comprehensive overview of the genetic relatedness and diversity within your data.
 
-- **Data Filtering and Subsetting**: Apply filters and subsets to focus on specific subsets of data for analysis.
-- **Comparative Analysis**: Compare multiple datasets or analysis results to identify similarities and differences.
-- **Exporting Results**: Export analysis results or visualizations in various formats for further analysis or sharing with collaborators.
+* **Phylogenetic Trees:** Visualize the constructed phylogenetic trees that represent the evolutionary relationships among the samples. Phylogenetic trees enable the identification of ancestral relationships and the exploration of branching patterns. Customize the visualization of phylogenetic trees by applying various transformations. You can adjust the layout, modify branch support values, and annotate the tree with additional information. This flexibility allows for the customization and tailored exploration of the phylogenetic tree visualization.
 
-Explore these other tools and features to gain more insights from your data and maximize the utility of the platform.
+To further enhance your data exploration, the platform provides features such as search, filtering, and sorting. These tools enable you to navigate and analyze your data effectively, focusing on specific subsets or attributes of interest. By leveraging these features, you can uncover hidden patterns, identify outliers, and gain deeper insights into your phylogenetic data.
+
+Whether you are examining genetic relationships, analyzing population structures, or investigating transmission patterns, the visualization capabilities of the PHYLOViZ Web Platform empower you to explore and understand your data in a comprehensive and customizable manner.
 
 ## Conclusion
 
-Congratulations! You have now familiarized yourself with the usage guide for the PHYLOViZ Web Platform. By following the steps and utilizing the various features discussed in this guide, you can effectively manage projects, upload files, create datasets, perform phylogenetic analysis, visualize data, and explore other tools and features.
+Congratulations! You have now familiarized yourself with the usage guide for the PHYLOViZ Web Platform. By following the steps and utilizing the various features discussed in this guide, you can effectively manage projects, upload files, create datasets, perform phylogenetic analysis, visualize and explore data.
 
 If you encounter any difficulties or have further questions, don't hesitate to consult the platform's documentation or reach out to our support team for assistance.
 
