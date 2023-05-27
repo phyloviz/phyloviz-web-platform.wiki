@@ -9,7 +9,6 @@
 - [API Documentation](api-documentation)
 - [Authentication](authentication)
 - [Data Model](data-model)
-- [Platform Extension](platform extension)
 
 ## Platform Extension
 - [Introduction](platform-extension-intro)
