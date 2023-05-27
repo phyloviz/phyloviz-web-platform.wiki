@@ -15,8 +15,6 @@ Follow these steps to create your account:
 
 Congratulations! You now have are authenticated on the PHYLOViZ Web Platform.
 
-Certainly! Here's an updated version of the "Navigating the Interface" section with the provided information:
-
 ## Navigating the Interface
 
 Once you have logged in to the platform, you can easily navigate through the interface to access various features and information. Here's a brief overview of the key elements:
