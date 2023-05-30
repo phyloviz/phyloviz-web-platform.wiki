@@ -21,4 +21,4 @@
 
 ## Additional Information ℹ️
 - [Roadmap](roadmap)
-- [FAQ](fac)
+- [FAQ](faq)
