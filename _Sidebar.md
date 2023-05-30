@@ -1,23 +1,23 @@
-# [PHYLOViZ Web Platform 🧬](https://github.com/bodybuilders-team/phyloviz-web-platform)
+# [PHYLOViZ Web Platform](https://github.com/bodybuilders-team/phyloviz-web-platform)
 - [Introduction](home)
 
-## Overview
+## Overview 🔎
 - [Getting Started](getting-started)
 - [Comparison to others](comparison-to-others)
 - [Usage Guide](usage-guide)
 
-## Documentation
+## Documentation 🗃️
 - [API Documentation](api-documentation)
 - [Authentication](authentication)
 - [Data Model](data-model)
 - [Testing](testing)
 - [Deployment](deployment)
 
-## How To
+## How To 🤔
 - [Extending the Platform](extending-the-platform)
 - [Implementing Custom Workflows](implementing-custom-workflows)
 - ...
 - [FAQ](fac)
 
-## Additional Information
+## Additional Information 🛈
 - [Roadmap](roadmap)
