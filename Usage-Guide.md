@@ -107,6 +107,11 @@ These operations can be accessed and performed within the available options for 
 
 Please note that the specific operations and tools available may vary depending on the nature of your dataset and the features provided by the platform. Refer to the platform's documentation or consult the support team for detailed instructions on how to perform specific phylogenetic analysis tasks.
 
+When you initiate a computation, a corresponding workflow is activated. To track the progress of this workflow, you can conveniently access the "Workflows" section within the project structure, where you'll find the current status of the workflow.
+<p align="center">
+  <img src="https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/eb544c85-d05b-4bb7-8822-d297fa7059f"/>
+</p>
+
 Next, let's explore how you can visualize your data to gain further insights and interpretations.
 
 ## Visualizing Phylogenetic Data
