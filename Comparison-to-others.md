@@ -20,7 +20,7 @@ Phylogeny.fr is a web service dedicated to reconstructing and analyzing phylogen
 
 SplitsTree is a widely used application for computing unrooted phylogenetic networks from molecular sequence data. It offers various methods for computing phylogenetic trees or networks. However, SplitsTree primarily focuses on the network-based approach and does not provide extensive customization options for layout or inference algorithms.
 
-## Advantages of PHYLOViZ Web Platform (PWP)
+## Advantages of PHYLOViZ Web Platform
 
 PWP addresses the limitations of existing tools and platforms by offering a comprehensive set of features and improvements. Here are some key advantages of PWP over other alternatives:
 
