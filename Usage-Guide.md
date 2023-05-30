@@ -123,6 +123,11 @@ In addition to performing phylogenetic analysis, the PHYLOViZ Web Platform offer
 
 * **Phylogenetic Trees:** Visualize the constructed phylogenetic trees that represent the evolutionary relationships among the samples. Phylogenetic trees enable the identification of ancestral relationships and the exploration of branching patterns. Customize the visualization of phylogenetic trees by applying various transformations. You can adjust the layout, modify branch support values, and annotate the tree with additional information. This flexibility allows for the customization and tailored exploration of the phylogenetic tree visualization.
 
+<p align="center">
+  <img src="https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/d58030bb-be85-4a04-85f4-dfcb51401bf7"/>
+</p>
+
+
 To further enhance your data exploration, the platform provides features such as search, filtering, and sorting. These tools enable you to navigate and analyze your data effectively, focusing on specific subsets or attributes of interest. By leveraging these features, you can uncover hidden patterns, identify outliers, and gain deeper insights into your phylogenetic data.
 
 Whether you are examining genetic relationships, analyzing population structures, or investigating transmission patterns, the visualization capabilities of the PHYLOViZ Web Platform empower you to explore and understand your data in a comprehensive and customizable manner.
