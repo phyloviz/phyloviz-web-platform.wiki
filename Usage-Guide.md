@@ -4,7 +4,7 @@ Welcome to the Usage Guide for the PHYLOViZ Web Platform! This guide will provid
 
 ## Table of Contents
 
-1. [Creating a Project](#creating-a-project)
+1. [Managing  Projects](#managing-projects)
 2. [Uploading Files](#uploading-files)
 3. [Creating Datasets](#creating-datasets)
 4. [Performing Phylogenetic Analysis](#performing-phylogenetic-analysis)
@@ -13,7 +13,7 @@ Welcome to the Usage Guide for the PHYLOViZ Web Platform! This guide will provid
     * [Tree Views](#tree-views)
 5. [Visualizing Data](#visualizing-data)
 
-## Creating a Project
+## Managing Projects
 
 To get started with your analysis, you need to create a project. A project serves as a container for your datasets, analyses, and visualizations. Follow these steps to create a new project:
 
