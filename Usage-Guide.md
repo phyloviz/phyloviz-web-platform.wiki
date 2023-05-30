@@ -4,9 +4,9 @@ Welcome to the Usage Guide for the PHYLOViZ Web Platform! This guide will provid
 
 ## Table of Contents
 
-1. [Managing  Projects](#managing-projects)
+1. [Managing Projects](#managing-projects)
 2. [Uploading Files](#uploading-files)
-3. [Creating Datasets](#creating-datasets)
+3. [Managing Datasets](#managing-datasets)
 4. [Performing Phylogenetic Analysis](#performing-phylogenetic-analysis)
     * [Distance Matrices](#distance-matrices)
     * [Trees](#trees)
