@@ -1,3 +1,3 @@
-# Extending the Platform
+# Extend the Platform
 
 _section under construction_
