@@ -19,5 +19,5 @@
 - ...
 - [FAQ](fac)
 
-## Additional Information 🛈
+## Additional Information ℹ️
 - [Roadmap](roadmap)
