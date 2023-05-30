@@ -8,9 +8,9 @@ Welcome to the Usage Guide for the PHYLOViZ Web Platform! This guide will provid
 2. [Uploading Files](#uploading-files)
 3. [Creating Datasets](#creating-datasets)
 4. [Performing Phylogenetic Analysis](#performing-phylogenetic-analysis)
-  4.1 [Distance Matrices](#distance-matrices)
-  4.2 [Trees](#trees)
-  4.3 [Tree Views](#tree-views)
+    4.1 [Distance Matrices](#distance-matrices)
+    4.2 [Trees](#trees)
+    4.3 [Tree Views](#tree-views)
 5. [Visualizing Data](#visualizing-data)
 
 ## Creating a Project
