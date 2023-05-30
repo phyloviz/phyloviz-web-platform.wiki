@@ -40,7 +40,7 @@ With your project open, you can navigate to the "Upload Files" section to upload
 
 Once the upload is complete, the files will appear in the project structure and can be included in datasets.
 
-## Creating Datasets
+## Managing Datasets
 
 After uploading your files, you can create datasets for analysis. Follow these steps to create a dataset:
 
