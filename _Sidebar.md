@@ -14,7 +14,7 @@
 - [Deployment](deployment)
 
 ## How To 🤔
-- [Extending the Platform](extending-the-platform)
+- [Extend the Platform](extend-the-platform)
 - [Customize Workflows](customize-workflows)
 - [Customize Data Repositories](customize-data-repos)
 - [Contribute](https://github.com/bodybuilders-team/phyloviz-web-platform/blob/master/docs/CONTRIBUTING.md)
