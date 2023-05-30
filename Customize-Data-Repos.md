@@ -12,8 +12,7 @@ The PHYLOViZ Web Platform allows for customization of data repositories, providi
 
 ## Using a Custom Data Repository
 
-_section under construction_
-[Provide a step-by-step guide here on how to use a custom data repository in the PHYLOViZ Web Platform. Include information such as prerequisites, setup instructions, and configuration steps. If you don't have specific information on this topic, you can leave this section blank or provide a general overview.]
+[_section under construction_: Provide a step-by-step guide here on how to use a custom data repository in the PHYLOViZ Web Platform. Include information such as prerequisites, setup instructions, and configuration steps. If you don't have specific information on this topic, you can leave this section blank or provide a general overview.]
 
 ## Adaptation with Adapters
 
@@ -23,6 +22,6 @@ To seamlessly integrate repositories with different interfaces into the platform
 
 Custom data repositories offer enhanced functionality and performance for specific use cases. For example, when efficient storage and retrieval of distance matrices are required, incorporating a repository optimized for this purpose can provide significant advantages. By selectively utilizing specialized repositories alongside the default repositories, users can achieve more effective solutions tailored to their specific requirements.
 
-[Include any additional information, tips, or best practices related to custom data repositories if applicable.]
+[_section under construction_: Include any additional information, tips, or best practices related to custom data repositories if applicable.]
 
 By leveraging the customization capabilities of data repositories, users of the PHYLOViZ Web Platform can efficiently store, manage, and retrieve phylogenetic data in a manner that aligns with their unique research needs.
