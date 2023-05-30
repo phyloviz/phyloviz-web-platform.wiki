@@ -8,7 +8,7 @@ Welcome to the Usage Guide for the PHYLOViZ Web Platform! This guide will provid
 2. [Uploading Files](#uploading-files)
 3. [Managing Datasets](#managing-datasets)
 4. [Performing Phylogenetic Analysis](#performing-phylogenetic-analysis)
-5. [Visualizing Data](#visualizing-data)
+5. [Visualizing Phylogenetic Data](#visualizing-phylogenetic-data)
 
 ## Managing Projects
 
