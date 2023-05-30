@@ -8,11 +8,11 @@ Welcome to the official wiki of the PHYLOViZ Web Platform! This wiki serves as a
 
 If you want to delve deeper into the project, we invite you to explore the project's final report, available [here](https://github.com/bodybuilders-team/phyloviz-web-platform/blob/master/docs/report.pdf). This report offers detailed insights into the development process, methodologies used, and the overall architecture of the PHYLOViZ Web Platform.
 
-## [Overview 🔎](overview)
+## Overview 🔎
 
 In this section, you will find an overview of the platform, its features, and its advantages over other similar tools. Get started with the platform by referring to the detailed guide on how to get started. Explore the comparison to other tools to understand why PHYLOViZ Web Platform stands out from the rest. Additionally, you can find a comprehensive usage guide that will walk you through the various functionalities and capabilities of the platform.
 
-## [Documentation 🗃️](documentation)
+## Documentation 🗃️
 
 The documentation section provides in-depth information about the platform's API. It includes detailed API documentation to help you understand the available endpoints and their functionalities. Learn about the authentication mechanisms employed by the platform to ensure secure access to the system. Dive into the data model section to gain insights into the underlying structure and organization of data within the platform. Explore the testing and deployment guides to learn best practices for ensuring platform stability and efficient deployment.
 
