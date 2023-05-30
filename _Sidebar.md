@@ -3,8 +3,8 @@
 
 ## Overview 🔎
 - [Getting Started](getting-started)
-- [Comparison to others](comparison-to-others)
 - [Usage Guide](usage-guide)
+- [Comparison to others](comparison-to-others)
 
 ## Documentation 🗃️
 - [API Documentation](api-documentation)
