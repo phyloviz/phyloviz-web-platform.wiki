@@ -52,7 +52,12 @@ Congratulations! You have successfully created your first project on the PHYLOVi
 
 Upon creating a project, you will be redirected to the project page, where you can begin creating your datasets and performing your phylogenetic analysis tasks. This page serves as the central hub for managing and organizing your project-specific data and analyses.
 
-You can access the project and any existing projects by clicking on the "Open Project" button. This button will redirect you to the list of available projects. From there, you can select and open the desired project to access its respective project page.
+You can access the project and any existing projects by clicking on the "Open Project" button. 
+![image](https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/e5fc8e56-4717-4259-92fc-b3e3543bbec2)
+
+This button will redirect you to the list of available projects. From there, you can select and open the desired project to access its respective project page.
+![image](https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/b653ce03-b3b2-4a18-a6d4-5ee9e245ea8c)
+
 
 ## Next Steps
 
