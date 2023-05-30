@@ -26,4 +26,4 @@ The additional information section covers the platform's roadmap, providing insi
 
 Thank you for choosing the PHYLOViZ Web Platform! We hope this wiki serves as a valuable resource for your phylogenetic analysis and visualization needs. Should you require any further assistance, feel free to explore the various sections and reach out to our dedicated team of developers. Happy exploring and contributing!
 
-Thank you for choosing the PHYLOViZ Web Platform, and we hope you find this wiki helpful in your journey!
+> Thank you for choosing the PHYLOViZ Web Platform, and we hope you find this wiki helpful in your journey!
