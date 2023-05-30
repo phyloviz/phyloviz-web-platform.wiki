@@ -51,8 +51,6 @@ Synchronization between the frontend and workflow changes is essential:
 - Addition of new workflows: Operations and views should be implemented in the frontend to invoke the newly added workflows.
 - Renaming of existing workflows: The frontend should reflect the updated names of workflows.
 - Modification of input parameters: Views should be updated to accommodate changes in input parameters.
-- Changes to tasks within workflows: No further action is required, as the tasks are
-
- modified within the workflow.
+- Changes to tasks within workflows: No further action is required, as the tasks are modified within the workflow.
 
 By providing configuration flexibility, the PHYLOViZ Web Platform enables users to customize and adapt workflows to meet their specific requirements efficiently.
