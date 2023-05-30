@@ -82,11 +82,26 @@ With your dataset created, you can proceed to perform phylogenetic analysis task
 
 The PHYLOViZ Web Platform provides a comprehensive set of powerful tools for performing phylogenetic analysis on your datasets. These tools allow you to gain insights into the evolutionary relationships and genetic diversity within your data. Here are some key operations available for dataset analysis:
 
+### Distance Matrices
+
 * **Compute Distance Matrices**: Calculate genetic distances between sequences or samples in your dataset. Distance matrices provide valuable information for constructing phylogenetic trees and analyzing genetic relatedness.
+<p align="center">
+  <img src="https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/15438857-d7b7-4efe-ac81-c16754b680e6"/>
+</p>
+
+### Trees
 
 * **Compute Phylogenetic Trees**: Construct phylogenetic trees based on the genetic relationships inferred from your dataset. Phylogenetic trees visualize the evolutionary branching patterns and help identify ancestral relationships among the sequences.
+<p align="center">
+  <img src="https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/d7d6aa3e-042d-4928-b902-55842a92f436"/>
+</p>
+
+### Tree Views
 
 * **Compute Tree Views**: Generate different views of the constructed phylogenetic trees to analyze and interpret the evolutionary relationships. This includes exploring different tree layouts, branch support values, and tree annotation options.
+<p align="center">
+  <img src="https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/abd2a8ad-cc8e-45d4-8361-6538aaa505c4"/>
+</p>
 
 These operations can be accessed and performed within the available options for your dataset. By utilizing these tools, you can gain a deeper understanding of the genetic relationships and evolutionary history present in your data.
 
