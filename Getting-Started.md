@@ -34,13 +34,19 @@ Once you have logged in to the platform, you can easily navigate through the int
 
 By utilizing the navigation features and exploring these different sections of the interface, you can efficiently work with your data, manage projects, and access relevant resources.
 
+![image](https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/6e52f191-5f37-4115-a3e7-558f045d11b0)
+
+
 ## Creating your First Project
 
 To start working with your data, you'll need to create a new project. Follow these steps:
 
 1. From the homepage or the navigation bar, click on "New Project";
+![image](https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/27cea91d-90dd-412a-aad1-c976293b42cf)
 2. Fill in the project details, such as the name and description;
 3. Click "Create Project" to create your project.
+![image](https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/a6059595-0f16-4e03-b40c-932650ffb410)
+
 
 Congratulations! You have successfully created your first project on the PHYLOViZ Web Platform.
 
