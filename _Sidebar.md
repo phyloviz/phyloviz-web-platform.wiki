@@ -15,8 +15,8 @@
 
 ## How To 🤔
 - [Extending the Platform](extending-the-platform)
-- [Implementing Custom Workflows](implementing-custom-workflows)
-- [Implementing Custom Data Repositories](implementing-custom-data-repos)
+- [Customize Workflows](customize-workflows)
+- [Customize Data Repositories](customize-data-repos)
 - [Contribute](https://github.com/bodybuilders-team/phyloviz-web-platform/blob/master/docs/CONTRIBUTING.md)
 
 ## Additional Information ℹ️
