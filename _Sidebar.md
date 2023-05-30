@@ -17,7 +17,7 @@
 - [Extending the Platform](extending-the-platform)
 - [Implementing Custom Workflows](implementing-custom-workflows)
 - ...
-- [Contribute](contribute)
+- [Contribute](https://github.com/bodybuilders-team/phyloviz-web-platform/blob/master/docs/CONTRIBUTING.md)
 
 ## Additional Information ℹ️
 - [Roadmap](roadmap)
