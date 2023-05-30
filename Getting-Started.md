@@ -44,7 +44,7 @@ To start working with your data, you'll need to create a new project. Follow the
 1. From the homepage or the navigation bar, click on "New Project";
 ![image](https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/27cea91d-90dd-412a-aad1-c976293b42cf)
 2. Fill in the project details, such as the name and description;
-3. Click "Create Project" to create your project.
+3. Click "Create" to create your project.
 ![image](https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/a6059595-0f16-4e03-b40c-932650ffb410)
 
 
