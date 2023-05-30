@@ -18,19 +18,29 @@ Welcome to the Usage Guide for the PHYLOViZ Web Platform! This guide will provid
 To get started with your analysis, you need to create a project. A project serves as a container for your datasets, analyses, and visualizations. Follow these steps to create a new project:
 
 1. From the homepage or the navigation bar, click on "New Project";
-![image](https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/27cea91d-90dd-412a-aad1-c976293b42cf)
+<p align="center">
+  <img src="https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/27cea91d-90dd-412a-aad1-c976293b42cf"/>
+</p>
 2. Fill in the project details, such as the name and description;
 3. Click "Create" to create your project.
-![image](https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/a6059595-0f16-4e03-b40c-932650ffb410)
+<p align="center">
+  <img src="https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/a6059595-0f16-4e03-b40c-932650ffb410"/>
+</p>
 
 Upon creating a project, you will be redirected to the project page, where you can begin uploading files, creating your datasets and performing your phylogenetic analysis tasks. This page serves as the central hub for managing and organizing your project-specific data and analyses.
-![image](https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/3ef0b282-d6ef-4d8f-b1ea-13351db5e1a4)
+<p align="center">
+  <img src="https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/3ef0b282-d6ef-4d8f-b1ea-13351db5e1a4"/>
+</p>
 
 You can access the project and any existing projects by clicking on the "Open Project" button. 
-![image](https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/e5fc8e56-4717-4259-92fc-b3e3543bbec2)
+<p align="center">
+  <img src="https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/e5fc8e56-4717-4259-92fc-b3e3543bbec2"/>
+</p>
 
 This button will redirect you to the list of available projects. From there, you can select and open the desired project to access its respective project page.
-![image](https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/b653ce03-b3b2-4a18-a6d4-5ee9e245ea8c)
+<p align="center">
+  <img src="https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/b653ce03-b3b2-4a18-a6d4-5ee9e245ea8c"/>
+</p>
 
 ## Uploading Files
 
@@ -38,10 +48,16 @@ With your project open, you can navigate to the "Upload Files" section to upload
 
 1. Navigate to the "Upload Files" page;
 2. Select and upload your data files.
-![image](https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/1cb82394-4e47-4af1-afff-7416eb42856a)
+<p align="center">
+  <img src="https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/1cb82394-4e47-4af1-afff-7416eb42856a"/>
+</p>
+
 
 Once the upload is complete, the files will appear in the project structure and can be included in datasets.
-![image](https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/f26e594e-d9be-46ed-9e82-2f32e7c85905)
+
+<p align="center">
+  <img src="https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/f26e594e-d9be-46ed-9e82-2f32e7c85905"/>
+</p>
 
 ## Managing Datasets
 
@@ -52,7 +68,9 @@ After uploading your files, you can create datasets for analysis. Follow these s
 3. Choose the files to include in the dataset;
 4. Click "Create Dataset" to create your dataset.
 
-![image](https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/30e12c42-66d7-467b-8f6b-c50ff6b6f6c8)
+<p align="center">
+  <img src="https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/30e12c42-66d7-467b-8f6b-c50ff6b6f6c8"/>
+</p>
 
 With your dataset created, you can proceed to perform phylogenetic analysis tasks.
 
