@@ -55,6 +55,7 @@ After uploading your files, you can create datasets for analysis. Follow these s
 ![image](https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/30e12c42-66d7-467b-8f6b-c50ff6b6f6c8)
 
 With your dataset created, you can proceed to perform phylogenetic analysis tasks.
+
 <p align="center">
   <img src="https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/dd0fec63-7b6a-481e-8bf3-9cc826368601"/>
 </p>
