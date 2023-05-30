@@ -8,9 +8,6 @@ Welcome to the Usage Guide for the PHYLOViZ Web Platform! This guide will provid
 2. [Uploading Files](#uploading-files)
 3. [Managing Datasets](#managing-datasets)
 4. [Performing Phylogenetic Analysis](#performing-phylogenetic-analysis)
-    * [Distance Matrices](#distance-matrices)
-    * [Trees](#trees)
-    * [Tree Views](#tree-views)
 5. [Visualizing Data](#visualizing-data)
 
 ## Managing Projects
@@ -82,21 +79,15 @@ With your dataset created, you can proceed to perform phylogenetic analysis task
 
 The PHYLOViZ Web Platform provides a comprehensive set of powerful tools for performing phylogenetic analysis on your datasets. These tools allow you to gain insights into the evolutionary relationships and genetic diversity within your data. Here are some key operations available for dataset analysis:
 
-### Distance Matrices
-
 * **Compute Distance Matrices**: Calculate genetic distances between sequences or samples in your dataset. Distance matrices provide valuable information for constructing phylogenetic trees and analyzing genetic relatedness.
 <p align="center">
   <img src="https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/15438857-d7b7-4efe-ac81-c16754b680e6"/>
 </p>
 
-### Trees
-
 * **Compute Phylogenetic Trees**: Construct phylogenetic trees based on the genetic relationships inferred from your dataset. Phylogenetic trees visualize the evolutionary branching patterns and help identify ancestral relationships among the sequences.
 <p align="center">
   <img src="https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/d7d6aa3e-042d-4928-b902-55842a92f436"/>
 </p>
-
-### Tree Views
 
 * **Compute Tree Views**: Generate different views of the constructed phylogenetic trees to analyze and interpret the evolutionary relationships. This includes exploring different tree layouts, branch support values, and tree annotation options.
 <p align="center">
@@ -119,8 +110,14 @@ Next, let's explore how you can visualize your data to gain further insights and
 In addition to performing phylogenetic analysis, the PHYLOViZ Web Platform offers robust visualization capabilities to explore and interpret your data. You can visualize various aspects of your phylogenetic data, including:
 
 * **Typing Data:** Visualize the genetic typing information associated with your samples, such as allele profiles or sequence types.
+<p align="center">
+  <img src="https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/e22b50b1-bd9e-457d-8430-ea0aa544051c"/>
+</p>
 
 * **Isolate Data:** Explore individual isolates or samples within your dataset and visualize their attributes, such as metadata or genetic characteristics. This enables a detailed examination of specific samples and their relationships.
+<p align="center">
+  <img src="https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/3c25a63d-b56d-4895-87bd-e69f4ada7151"/>
+</p>
 
 * **Distance Matrices:** Visualize distance matrices, which represent the genetic distances between pairs of samples in your dataset. Distance matrices provide a comprehensive overview of the genetic relatedness and diversity within your data.
 
