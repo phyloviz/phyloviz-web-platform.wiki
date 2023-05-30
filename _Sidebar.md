@@ -6,7 +6,7 @@
 - [Comparison to others](comparison-to-others)
 - [Usage Guide](usage-guide)
 
-## Documentation and Support
+## Documentation
 - [API Documentation](api-documentation)
 - [Authentication](authentication)
 - [Data Model](data-model)
