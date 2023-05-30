@@ -17,6 +17,7 @@
 - [Extending the Platform](extending-the-platform)
 - [Implementing Custom Workflows](implementing-custom-workflows)
 - ...
+- [Contribute](contribute)
 
 ## Additional Information ℹ️
 - [Roadmap](roadmap)
