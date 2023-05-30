@@ -17,6 +17,7 @@
 - [Extending the Platform](extending-the-platform)
 - [Implementing Custom Workflows](implementing-custom-workflows)
 - ...
+- [FAQ](fac)
 
 ## Additional Information
 - [Roadmap](roadmap)
