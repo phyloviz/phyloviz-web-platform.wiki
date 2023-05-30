@@ -1,4 +1,4 @@
-# PHYLOViZ Web Platform
+# [PHYLOViZ Web Platform](https://github.com/bodybuilders-team/phyloviz-web-platform)
 - [Introduction](introduction)
 
 ## Overview
