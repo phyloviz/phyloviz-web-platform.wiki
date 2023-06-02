@@ -12,7 +12,7 @@ Workflow templates serve as blueprints for creating workflows, representing the 
 - Tasks: Each workflow consists of tasks associated with specific tools or commands. The template includes the commands to be executed in each task, with placeholders that are later replaced with the appropriate input arguments specified in the schema during workflow creation.
 
 Each of the arguments on the schema have a type, which can be:
-- **string**: argument is a string. **Needs another field "allowedValues"** that limits the values. This exists to prevent code injections, exactly because these arguments are replaced directly into the placeholders of the command arguments of the tools;
+- **string**: argument is a string. **Needs another field "allowed-values"** that limits the values. This exists to prevent code injections, exactly because these arguments are replaced directly into the placeholders of the command arguments of the tools;
 - **uuid**: argument is a UUID;
 - **objectid**: argument is an ObjectId;
 - **number** - argument is a number;
@@ -184,14 +184,15 @@ If the library you are using has that algorithm and you already have a workflow 
     },
 ```
 
+If the version of the library you are using (e.g. phylolib) does not have that algorithm, you can't simply modify the argument schema to be accepting of that algorithm without making changes to what library you are using.
 
-If the version of the library you are using (e.g. phylolib) does not have that algorithm, you can't simply modify the workflow to be accepting of that algorithm without making changes to the library you are using. If the 
+If there's a new version of the library you are using that has the algorithm, you only need to go to its tool template and change the docker image (if it changed).
 
-
+If the algorithm only exists as part of another library, or you simply want to use another library, you must create the tool template for it, and change the existing workflow template to instead use the new library. If the new library ends up not having all algorithms of the other library, or is worse than it at performance, you can create a workflow dedicated to this new library while keeping the other one intact. This allows us to keep supporting all algorithms all the time.
 
 ### Synchronization with the frontend application
 
-Synchronization between the frontend and workflow changes is essential:
+Configuring workflows not only involves changing the documents and tools, but also synchorinzing with the frontend application, which is who actually creates the workflows:
 
 - Addition of new workflows: Operations and views should be implemented in the frontend to invoke the newly added workflows.
 - Renaming of existing workflows: The frontend should reflect the updated names of workflows.
