@@ -4,12 +4,15 @@ The PHYLOViZ Web Platform provides the ability to customize workflows, allowing 
 
 ## Workflow Templates
 
-Workflow templates serve as blueprints for creating workflows. They define the structure and details of a workflow, including the following information:
+Workflow templates serve as blueprints for creating workflows, representing the existence of a workflow type itself: adding a workflow template means adding a new workflow type to be used by the application. They define the structure and details of a workflow, including the following information:
 
 - Workflow type: An identifier that categorizes the workflows built from the template.
 - Name and description: Clear and descriptive information about the purpose and functionality of the workflow.
 - Schema of input arguments: Specifies the expected input arguments for the workflow and defines their validation rules.
-- Tasks: Each workflow consists of tasks associated with specific tools or commands. The template includes the commands to be executed in each task, with placeholders that are later replaced with the appropriate input arguments during workflow creation.
+- Tasks: Each workflow consists of tasks associated with specific tools or commands. The template includes the commands to be executed in each task, with placeholders that are later replaced with the appropriate input arguments specified in the schema during workflow creation.
+
+Each of the arguments on the schema have a type, which can be:
+- string: needs another field "allowedValues" that limits the values. This exists to prevent code injections, exactly because these arguments are replaced directly into the placeholders of the command arguments of the tools.
 
 By utilizing workflow templates, users can easily create workflows with consistent structures and predefined behaviors.
 
@@ -28,6 +31,7 @@ Workflow instances represent the actual execution or non-execution state of work
 
 - Workflow ID: A unique identifier that distinguishes each specific workflow instance.
 - Workflow type: Corresponding to the type of the workflow template it was built upon.
+- Workflow name: The name of the workflow.
 - Project ID: Every workflow belongs to a project.
 - Workflow object: Contains the tasks to be executed, along with their associated tools and actions (commands).
 - Workflow status: Represents the current state of the workflow (e.g., RUNNING, SUCCESS, or FAILED).
@@ -46,11 +50,43 @@ To manage workflows effectively, the platform employs a Workflow Management Syst
 
 The platform allows administrators to easily configure workflows, enabling the definition of new tools and workflows. The API for the Compute Microservice focuses on validating initial parameters and launching workflows, while intrinsic behaviors and parameter validation are handled within the workflows themselves.
 
+By providing configuration flexibility, the PHYLOViZ Web Platform enables users to customize and adapt workflows to meet their specific requirements efficiently.
+
+Customization of workflows, whether adding, removing, or editing, requires configuring:
+- Workflow templates - which tasks it executes, the commands to be ran in the tool of each task, and the arguments it receives.
+- Tool templates - what is the docker image of the tool.
+- Tools - certain tools themselves might need to be configured to appropriately integrate into the workflows. These tools are auxiliary tools whose purpose is to, not run algorithms, but to get the data to input in the algorithms or handle metadata of the application. For instance, in our implementation, the tool "downloader" has as its purpose to download files such as typing data from an S3 bucket into the workflow's docker volume, for the following tasks to use them as a local file.
+
+Next we will enumerate the steps for each different case of customization, providing examples.
+
+### Adding a new workflow
+
+Workflow templates:
+1. **Create a new workflow template**, give it a unique type, and provide name and description to better identify it among the other workflows.
+2. **Add the input argument schema of the workflow to the template**, to filter badly formatted arguments from the get go in workflow creation. Specify the arguments and their types. These arguments are inputted directly into the command arguments of the tools, replacing the placeholders.
+3. **Add all needed tasks to the template**, each with the appropriate tool (tool id from a tool template) and the command to execute in it. Each command might have several placeholders that are substituted by the input arguments during workflow creation. Remember to write what order they are supposed to run in, by placing the name of the task to run after in the "children" of the task to run before.
+
+Tool templates:
+1. **Create the tool templates for any new tools**, specifying the tool name, which is used in the tasks of the workflow template, and the docker image of the tool. This step might not be needed if all the tools exist already.
+
+Tools:
+1. **Ensure the tools do what you want**. Obviously, the tools themselves need to be able to understand the specified command arguments in the tasks and do their job as intended. Special care to auxiliary tools, which are also responsible for reading and writing the metadata of the resources. If desired, these tools should not only create the metadata for the resource, but also be able to specify its source in the metadata, such as the algorithm used.
+
+For example, if we want to add a new workflow that calculates not one, but two trees, each of a different algorithm, the following steps are necessary:
+
+Workflow templates:
+1. Create the workflow template:
+    * type: "compute-two-trees";
+    * name: "Compute Two Trees";
+    * description: "Computes two trees from a single distance matrix, each with a different algorithm.";
+2. Add the input argument schema:
+    * "distanceMatrixId": { "type": "distanceMatrixId"}
+
+### Synchronization with the frontend application
+
 Synchronization between the frontend and workflow changes is essential:
 
 - Addition of new workflows: Operations and views should be implemented in the frontend to invoke the newly added workflows.
 - Renaming of existing workflows: The frontend should reflect the updated names of workflows.
 - Modification of input parameters: Views should be updated to accommodate changes in input parameters.
 - Changes to tasks within workflows: No further action is required, as the tasks are modified within the workflow.
-
-By providing configuration flexibility, the PHYLOViZ Web Platform enables users to customize and adapt workflows to meet their specific requirements efficiently.
