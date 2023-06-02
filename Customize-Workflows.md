@@ -190,11 +190,16 @@ If there's a new version of the library you are using that has the algorithm, yo
 
 If the algorithm only exists as part of another library, or you simply want to use another library, you must create the tool template for it, and change the existing workflow template to instead use the new library. If the new library ends up not having all algorithms of the other library, or is worse than it at performance, you can create a workflow dedicated to this new library while keeping the other one intact. This allows us to keep supporting all algorithms all the time.
 
+### Removing workflows
+
+The removal of a workflow simply envolves deleting its workflow template.
+
 ### Synchronization with the frontend application
 
-Configuring workflows not only involves changing the documents and tools, but also synchorinzing with the frontend application, which is who actually creates the workflows:
+Configuring workflows not only envolves changing the documents and tools, but also synchorinzing with the frontend application, which is who actually creates the workflows:
 
 - Addition of new workflows: Operations and views should be implemented in the frontend to invoke the newly added workflows.
+- Removing workflows: Operations and views for should be removed accordingly.
 - Renaming of existing workflows: The frontend should reflect the updated names of workflows.
 - Modification of input parameters: Views should be updated to accommodate changes in input parameters.
 - Changes to tasks within workflows: No further action is required, as the tasks are modified within the workflow.
