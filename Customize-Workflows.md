@@ -12,7 +12,16 @@ Workflow templates serve as blueprints for creating workflows, representing the 
 - Tasks: Each workflow consists of tasks associated with specific tools or commands. The template includes the commands to be executed in each task, with placeholders that are later replaced with the appropriate input arguments specified in the schema during workflow creation.
 
 Each of the arguments on the schema have a type, which can be:
-- string: needs another field "allowedValues" that limits the values. This exists to prevent code injections, exactly because these arguments are replaced directly into the placeholders of the command arguments of the tools.
+- **string**: argument is a string. **Needs another field "allowedValues"** that limits the values. This exists to prevent code injections, exactly because these arguments are replaced directly into the placeholders of the command arguments of the tools;
+- **uuid**: argument is a UUID;
+- **objectid**: argument is an ObjectId;
+- **number** - argument is a number;
+- **datasetId**: argument is the id of a dataset;
+- **distanceMatrixId**: argument is the id of a distance matrix;
+- **treeId**: argument is the id of a tree;
+- **treeViewId**: argument is the id of a treeView;
+
+"projectId" and "workflowId" are reserved arguments, which always replace the placeholders in the tool arguments, if they are present.
 
 By utilizing workflow templates, users can easily create workflows with consistent structures and predefined behaviors.
 
@@ -61,10 +70,12 @@ Next we will enumerate the steps for each different case of customization, provi
 
 ### Adding a new workflow
 
+To add a new workflow, several steps are needed:
+
 Workflow templates:
 1. **Create a new workflow template**, give it a unique type, and provide name and description to better identify it among the other workflows.
 2. **Add the input argument schema of the workflow to the template**, to filter badly formatted arguments from the get go in workflow creation. Specify the arguments and their types. These arguments are inputted directly into the command arguments of the tools, replacing the placeholders.
-3. **Add all needed tasks to the template**, each with the appropriate tool (tool id from a tool template) and the command to execute in it. Each command might have several placeholders that are substituted by the input arguments during workflow creation. Remember to write what order they are supposed to run in, by placing the name of the task to run after in the "children" of the task to run before.
+3. **Add all needed tasks to the template**, each with the appropriate tool (name from its tool template) and the command to execute in it. Each command might have several placeholders that are substituted by the input arguments during workflow creation. Remember to write what order they are supposed to run in, by placing the name of the task to run after in the "children" of the task to run before.
 
 Tool templates:
 1. **Create the tool templates for any new tools**, specifying the tool name, which is used in the tasks of the workflow template, and the docker image of the tool. This step might not be needed if all the tools exist already.
@@ -72,15 +83,111 @@ Tool templates:
 Tools:
 1. **Ensure the tools do what you want**. Obviously, the tools themselves need to be able to understand the specified command arguments in the tasks and do their job as intended. Special care to auxiliary tools, which are also responsible for reading and writing the metadata of the resources. If desired, these tools should not only create the metadata for the resource, but also be able to specify its source in the metadata, such as the algorithm used.
 
-For example, if we want to add a new workflow that calculates not one, but two trees, each of a different algorithm, the following steps are necessary:
+**For example, if we want to add a new workflow that calculates not one, but two trees, each of a different algorithm, the following steps are necessary:**
 
-Workflow templates:
-1. Create the workflow template:
-    * type: "compute-two-trees";
-    * name: "Compute Two Trees";
-    * description: "Computes two trees from a single distance matrix, each with a different algorithm.";
-2. Add the input argument schema:
-    * "distanceMatrixId": { "type": "distanceMatrixId"}
+Create the workflow template, add type, name, description and argument schema:
+```
+"type": "compute-two-trees",
+"name": "Compute Two Trees",
+"description": "Computes two trees from a single distance matrix, each with a different algorithm.",
+"arguments": {
+  "distanceMatrixId": { "type": "distanceMatrixId" },
+  "datasetId": { "type": "datasetId" },
+  "firstTreeAlgorithm": { "type": "string", "allowedValues": [(...)] },
+  "secondTreeAlgorithm": { "type": "string", "allowedValues": [(...)]}
+}
+```
+    
+All needed tasks to the template:
+* One task for downloading the distance matrix;
+* Two tasks, one for each tree calculation, and using a different algorithm from the arguments (firstTreeAlgorithm and secondTreeAlgorithm);
+* Two tasks, one for each tree, to upload the trees to S3 and create their metadata, which contains the algorithm used.
+```
+"tasks": [
+      {
+        "taskId": "downloadDistanceMatrix",
+        "tool": "downloader",
+        "action": {
+          "command": "--project-id=${projectId} --dataset-id=${datasetId} --resource-id=${distanceMatrixId} --resource-type=distance-matrix  --workflow-id=${workflowId} --out=/phyloviz-web-platform/distance_matrix.txt"
+        },
+        "children": [
+          "firstTreeCalculation"
+        ]
+      },
+      {
+        "taskId": "firstTreeCalculation",
+        "tool": "phylolib",
+        "action": {
+          "command": "algorithm ${algorithm} --matrix=symmetric:/phyloviz-web-platform/distance_matrix.txt --out=newick:/phyloviz-web-platform/tree1.txt"
+        },
+        "children": [
+          "secondTreeCalculation"
+        ]
+      },
+      {
+        "taskId": "secondTreeCalculation",
+        "tool": "phylolib",
+        "action": {
+          "command": "algorithm ${algorithm} --matrix=symmetric:/phyloviz-web-platform/distance_matrix.txt --out=newick:/phyloviz-web-platform/tree2.txt"
+        },
+        "children": [
+          "firstTreeUpload"
+        ]
+      },
+      {
+        "taskId": "firstTreeUpload",
+        "tool": "uploader",
+        "action": {
+          "command": " --file-path=/phyloviz-web-platform/tree1.txt --project-id=${projectId} --dataset-id=${datasetId} --workflow-id=${workflowId} --resource-type=tree --source-type=algorithm-distance-matrix --algorithm=${firstTreeAlgorithm} --distance-matrix-id=${distanceMatrixId} --parameters={}"
+        },
+        "children": [
+          "secondTreeUpload"
+        ]
+      },
+      {
+        "taskId": "secondTreeUpload",
+        "tool": "uploader",
+        "action": {
+          "command": " --file-path=/phyloviz-web-platform/tree2.txt --project-id=${projectId} --dataset-id=${datasetId} --workflow-id=${workflowId} --resource-type=tree --source-type=algorithm-distance-matrix --algorithm=${secondTreeAlgorithm} --distance-matrix-id=${distanceMatrixId} --parameters={}"
+        }
+      }
+    ]
+```
+
+If the tools you need to not exist, you need to create them and their tool templates.
+If the tools you need do not do what you want, edit them.
+
+In this example, the tools already existed. However, for the purpose of the explanation, let's say instead of using two different tasks of the tool "uploader", we used one single task. I would need to change the "uploader" tool to take double of every argument, and inside of it, handle those arguments for each of the different trees. If instead I used a custom tool that does the same, I'd need to create a tool template for it.
+
+### Editing existing workflows
+
+There are different possibilities of changes to be done to workflows.
+Let's say there's a new algorithm for tree computation that you want to support.
+
+If the library you are using has that algorithm and you already have a workflow that works on tree computation, if you built that workflow to generically work for any algorithm, you might only need to change the input argument schema to have that algorithm as an allowed value.
+
+```
+{
+    "type": "compute-tree",
+    "name": "Compute Tree",
+    "description": "Computes a tree, given an existing distance matrix of the dataset and the tree calculation algorithm.",
+    "arguments": {
+      (...),
+      "algorithm": {
+        "type": "string",
+        "allowed-values": [
+          "goeburst",
+          "edmonds",
+          // Add new algorithm
+        ]
+      }
+    },
+```
+
+
+If the version of the library you are using (e.g. phylolib) does not have that algorithm, you can't simply modify the workflow to be accepting of that algorithm without making changes to the library you are using. If the 
+
+
 
 ### Synchronization with the frontend application
 
