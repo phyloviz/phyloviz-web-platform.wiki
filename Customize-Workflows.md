@@ -47,7 +47,7 @@ Create the workflow template, add type, name, description and argument schema:
 }
 ```
     
-All needed tasks to the template:
+Add all needed tasks to the template:
 * One task for downloading the distance matrix;
 * Two tasks, one for each tree calculation, and using a different algorithm from the arguments (firstTreeAlgorithm and secondTreeAlgorithm);
 * Two tasks, one for each tree, to upload the trees to S3 and create their metadata, which contains the algorithm used.
