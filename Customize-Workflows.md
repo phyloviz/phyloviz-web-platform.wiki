@@ -192,11 +192,11 @@ If the algorithm only exists as part of another library, or you simply want to u
 
 ### Removing workflows
 
-The removal of a workflow simply envolves deleting its workflow template.
+The removal of a workflow simply involves deleting its workflow template.
 
 ### Synchronization with the frontend application
 
-Configuring workflows not only envolves changing the documents and tools, but also synchorinzing with the frontend application, which is who actually creates the workflows:
+Configuring workflows not only involves changing the documents and tools, but also synchorinzing with the frontend application, which is who actually creates the workflows:
 
 - Addition of new workflows: Operations and views should be implemented in the frontend to invoke the newly added workflows.
 - Removing workflows: Operations and views for should be removed accordingly.
