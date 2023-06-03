@@ -21,7 +21,7 @@ Each of the arguments on the schema have a type, which can be:
 - **treeId**: argument is the id of a tree;
 - **treeViewId**: argument is the id of a tree view;
 
-"projectId" and "workflowId" are reserved arguments, which always replace the placeholders in the tool arguments, if they are present.
+"projectId" and "workflowId" are reserved arguments, which always replace the placeholders in the task, if they are present.
 
 By utilizing workflow templates, users can easily create workflows with consistent structures and predefined behaviors.
 
