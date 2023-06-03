@@ -15,11 +15,11 @@ Each of the arguments on the schema have a type, which can be:
 - **string**: argument is a string. **Needs another field "allowed-values"** that limits the values. This exists to prevent code injections, exactly because these arguments are replaced directly into the placeholders of the command arguments of the tools;
 - **uuid**: argument is a UUID;
 - **objectid**: argument is an ObjectId;
-- **number** - argument is a number;
+- **number**: argument is a number;
 - **datasetId**: argument is the id of a dataset;
 - **distanceMatrixId**: argument is the id of a distance matrix;
 - **treeId**: argument is the id of a tree;
-- **treeViewId**: argument is the id of a treeView;
+- **treeViewId**: argument is the id of a tree view;
 
 "projectId" and "workflowId" are reserved arguments, which always replace the placeholders in the tool arguments, if they are present.
 
