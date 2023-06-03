@@ -2,6 +2,8 @@
 
 The PHYLOViZ Web Platform provides the ability to customize workflows, allowing users to define and configure procedures tailored to their specific needs. Workflows are composed of tasks or steps that are executed sequentially, with outputs from one task serving as inputs for subsequent tasks. This section explains the different components of workflows and how they can be customized.
 
+For more information on the documents used for workflows, check [Data Model - Workflow documents](https://github.com/bodybuilders-team/phyloviz-web-platform/wiki/Data-Model#workflow-documents). Knowledge of these is essential to understand how to configure them.
+
 ## Configuration
 
 The platform allows administrators to easily configure workflows, enabling the definition of new tools and workflows. The API for the Compute Microservice focuses on validating initial parameters and launching workflows, while intrinsic behaviors and parameter validation are handled within the workflows themselves.
