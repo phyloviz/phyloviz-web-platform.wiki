@@ -13,7 +13,7 @@ By providing configuration flexibility, the PHYLOViZ Web Platform enables users 
 Customization of workflows, whether adding, removing, or editing, requires configuring:
 - Workflow templates - which tasks it executes, the commands to be ran in the tool of each task, and the arguments it receives.
 - Tool templates - what is the docker image of the tool.
-- Tools - certain tools themselves might need to be configured to appropriately integrate into the workflows. These tools are auxiliary tools whose purpose is to, not run algorithms, but to get the data to input in the algorithms or handle metadata of the application. For instance, in our implementation, the tool "downloader" has as its purpose to download files such as typing data from an S3 bucket into the workflow's docker volume, for the following tasks to use them as a local file.
+- Tools - certain tools themselves might need to be configured to appropriately integrate the workflows into the application. These tools are auxiliary tools whose purpose is to, not run algorithms, but to get the data to input in the algorithms or handle metadata of the application. For instance, in our implementation, the tool "downloader" has as its purpose to download files such as typing data from an S3 bucket into the workflow's docker volume, for the following tasks to use them as a local file.
 
 Next we will enumerate the steps for each different case of customization, providing examples.
 
