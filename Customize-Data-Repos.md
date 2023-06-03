@@ -16,7 +16,7 @@ The PHYLOViZ Web Platform allows for customization of data repositories, providi
 
 ## Adaptation with Adapters
 
-To seamlessly integrate repositories with different interfaces into the platform, adapters play a crucial role. Adapters transform or adapt existing code to conform to a common interface, ensuring compatibility between repositories and the platform. This approach, known as the Adapter design pattern, allows for the utilization of a variety of repositories without impacting the platform's core business logic. In the context of the PHYLOViZ Web Platform, the data repositories are referred to as "adapters," emphasizing their ability to adapt existing repositories to the common interface.
+To seamlessly integrate repositories with different interfaces into the platform, adapters play a crucial role. Adapters transform or adapt existing code to conform to a common interface, ensuring compatibility between repositories and the platform. This approach, known as the Adapter design pattern, allows for the utilization of a variety of repositories without impacting the platform's core business logic. In the context of the PHYLOViZ Web Platform, the data repositories can be referred to as "adapters," emphasizing their ability to adapt existing repositories to the common interface.
 
 ## Customization for Enhanced Functionality
 
