@@ -6,120 +6,125 @@ For more information on the documents used for workflows, check [Data Model - Wo
 
 ## Configuration
 
-The platform allows administrators to easily configure workflows, enabling the definition of new tools and workflows. The API for the Compute Microservice focuses on validating initial parameters and launching workflows, while intrinsic behaviors and parameter validation are handled within the workflows themselves.
+By providing configuration flexibility, the PHYLOViZ Web Platform enables users to efficiently customize and adapt workflows to meet their specific requirements.
 
-By providing configuration flexibility, the PHYLOViZ Web Platform enables users to customize and adapt workflows to meet their specific requirements efficiently.
+Customizing workflows, whether it involves adding, removing, or editing elements, requires configuring the following:
+- Workflow templates: These templates define the tasks executed, the corresponding commands to be run, and the arguments received by each task.
+- Tool templates: These templates specify the Docker image associated with each tool and other tool-related configurations, e.g. network mode.
+- Tools: Certain tools themselves may require configuration to seamlessly integrate workflows into the application. These tools are auxiliary tools that handle data input for algorithms or manage application metadata. For example, in our implementation, the "downloader" tool is responsible for downloading files such as typing data from an S3 bucket into the workflow's Docker volume, enabling subsequent tasks to use them as local files.
 
-Customization of workflows, whether adding, removing, or editing, requires configuring:
-- Workflow templates - which tasks it executes, the commands to be ran in the tool of each task, and the arguments it receives.
-- Tool templates - what is the docker image of the tool.
-- Tools - certain tools themselves might need to be configured to appropriately integrate the workflows into the application. These tools are auxiliary tools whose purpose is to, not run algorithms, but to get the data to input in the algorithms or handle metadata of the application. For instance, in our implementation, the tool "downloader" has as its purpose to download files such as typing data from an S3 bucket into the workflow's docker volume, for the following tasks to use them as a local file.
+In the following sections, we will outline the steps for customizing workflows in different scenarios and provide illustrative examples.
 
-Next we will enumerate the steps for each different case of customization, providing examples.
+### Adding a New Workflow
 
-### Adding a new workflow
+To add a new workflow, several steps are required:
 
-To add a new workflow, several steps are needed:
+Workflow Templates:
+1. **Create a new workflow template**: Assign a unique type to the template and provide a name and description to distinguish it from other workflows.
+2. **Add the input argument schema of the workflow to the template:** Define the arguments and their types. This step ensures that badly formatted arguments are filtered out during workflow creation. These arguments are directly inputted into the command arguments of the tools, replacing placeholders.
+3. **Add all the necessary tasks to the template:** Include each task with the appropriate tool (referencing its tool template) and the corresponding command to execute. Each command may contain placeholders that are replaced with input arguments during workflow creation. Specify the order of execution by including the name of the task to run afterward in the "children" field of the preceding task.
 
-Workflow templates:
-1. **Create a new workflow template**, give it a unique type, and provide name and description to better identify it among the other workflows.
-2. **Add the input argument schema of the workflow to the template**, to filter badly formatted arguments from the get go in workflow creation. Specify the arguments and their types. These arguments are inputted directly into the command arguments of the tools, replacing the placeholders.
-3. **Add all needed tasks to the template**, each with the appropriate tool (name from its tool template) and the command to execute in it. Each command might have several placeholders that are substituted by the input arguments during workflow creation. Remember to write what order they are supposed to run in, by placing the name of the task to run after in the "children" of the task to run before.
-
-Tool templates:
-1. **Create the tool templates for any new tools**, specifying the tool name, which is used in the tasks of the workflow template, and the docker image of the tool. This step might not be needed if all the tools exist already.
+Tool Templates:
+1. **Create tool templates for any new tools:** Specify the tool name, which is used in the tasks of the workflow template, and the Docker image associated with the tool. This step may not be necessary if all the required tools already exist.
 
 Tools:
-1. **Ensure the tools do what you want**. Obviously, the tools themselves need to be able to understand the specified command arguments in the tasks and do their job as intended. Special care to auxiliary tools, which are also responsible for reading and writing the metadata of the resources. If desired, these tools should not only create the metadata for the resource, but also be able to specify its source in the metadata, such as the algorithm used.
+1. **Ensure the tools meet the desired requirements:** Verify that the tools can understand the specified command arguments in the tasks and perform their intended functions. Pay special attention to auxiliary tools, as they are responsible for reading and writing resource metadata. If desired, these tools should not only create metadata but also specify the source of the resource in the metadata, such as the algorithm used.
 
-**For example, if we want to add a new workflow that calculates not one, but two trees, each of a different algorithm, the following steps are necessary:**
+For example, suppose we want to add a new workflow that calculates two trees, each using a different algorithm. The following steps are necessary:
 
-Create the workflow template, add type, name, description and argument schema:
+Create the workflow template and add type, name, description, and argument schema:
+
 ```
-"type": "compute-two-trees",
-"name": "Compute Two Trees",
-"description": "Computes two trees from a single distance matrix, each with a different algorithm.",
-"arguments": {
-  "distanceMatrixId": { "type": "distanceMatrixId" },
-  "datasetId": { "type": "datasetId" },
-  "firstTreeAlgorithm": { "type": "string", "allowedValues": [(...)] },
-  "secondTreeAlgorithm": { "type": "string", "allowedValues": [(...)]}
-}
+    "type": "compute-two-trees",
+    "name": "Compute Two Trees",
+    "description": "Computes two trees from a single distance matrix, 
+    each with a different algorithm.",
+    "arguments": {
+      "distanceMatrixId": { "type": "distanceMatrixId" },
+      "datasetId": { "type": "datasetId" },
+      "firstTreeAlgorithm": {
+        "type": "string",
+        "allowedValues": [(...)]
+      },
+      "secondTreeAlgorithm": {
+        "type": "string",
+        "allowedValues": [(...)]
+       }
+    }
 ```
     
-Add all needed tasks to the template:
-* One task for downloading the distance matrix;
-* Two tasks, one for each tree calculation, and using a different algorithm from the arguments (firstTreeAlgorithm and secondTreeAlgorithm);
-* Two tasks, one for each tree, to upload the trees to S3 and create their metadata, which contains the algorithm used.
+Add all the necessary tasks to the template. For this example, this includes:
+- One task for downloading the distance matrix.
+- Two tasks, each for calculating a tree using a different algorithm based on the arguments (\verb|firstTreeAlgorithm| and \verb|secondTreeAlgorithm|).
+- Two tasks, one for each tree, to upload the trees to S3 and create their metadata, which includes the algorithm used.
 ```
 "tasks": [
-      {
-        "taskId": "downloadDistanceMatrix",
-        "tool": "downloader",
-        "action": {
-          "command": "--project-id=${projectId} --dataset-id=${datasetId} --resource-id=${distanceMatrixId} --resource-type=distance-matrix  --workflow-id=${workflowId} --out=/phyloviz-web-platform/distance_matrix.txt"
-        },
-        "children": [
-          "firstTreeCalculation"
-        ]
-      },
-      {
-        "taskId": "firstTreeCalculation",
-        "tool": "phylolib",
-        "action": {
-          "command": "algorithm ${algorithm} --matrix=symmetric:/phyloviz-web-platform/distance_matrix.txt --out=newick:/phyloviz-web-platform/tree1.txt"
-        },
-        "children": [
-          "secondTreeCalculation"
-        ]
-      },
-      {
-        "taskId": "secondTreeCalculation",
-        "tool": "phylolib",
-        "action": {
-          "command": "algorithm ${algorithm} --matrix=symmetric:/phyloviz-web-platform/distance_matrix.txt --out=newick:/phyloviz-web-platform/tree2.txt"
-        },
-        "children": [
-          "firstTreeUpload"
-        ]
-      },
-      {
-        "taskId": "firstTreeUpload",
-        "tool": "uploader",
-        "action": {
-          "command": " --file-path=/phyloviz-web-platform/tree1.txt --project-id=${projectId} --dataset-id=${datasetId} --workflow-id=${workflowId} --resource-type=tree --source-type=algorithm-distance-matrix --algorithm=${firstTreeAlgorithm} --distance-matrix-id=${distanceMatrixId} --parameters={}"
-        },
-        "children": [
-          "secondTreeUpload"
-        ]
-      },
-      {
-        "taskId": "secondTreeUpload",
-        "tool": "uploader",
-        "action": {
-          "command": " --file-path=/phyloviz-web-platform/tree2.txt --project-id=${projectId} --dataset-id=${datasetId} --workflow-id=${workflowId} --resource-type=tree --source-type=algorithm-distance-matrix --algorithm=${secondTreeAlgorithm} --distance-matrix-id=${distanceMatrixId} --parameters={}"
-        }
-      }
+  {
+    "taskId": "downloadDistanceMatrix",
+    "tool": "downloader",
+    "action": {
+      "command": "--project-id=${projectId} --dataset-id=${datasetId} --resource-id=${distanceMatrixId} --resource-type=distance-matrix --workflow-id=${workflowId} --out=/phyloviz-web-platform/distance_matrix.txt"
+    },
+    "children": [
+      "firstTreeCalculation"
     ]
+  },
+  {
+    "taskId": "firstTreeCalculation",
+    "tool": "phylolib",
+    "action": {
+      "command": "algorithm ${algorithm} --matrix=symmetric:/phyloviz-web-platform/distance_matrix.txt --out=newick:/phyloviz-web-platform/tree1.txt"
+    },
+    "children": [
+      "secondTreeCalculation"
+    ]
+  },
+  {
+    "taskId": "secondTreeCalculation",
+    "tool": "phylolib",
+    "action": {
+      "command": "algorithm ${algorithm} --matrix=symmetric:/phyloviz-web-platform/distance_matrix.txt --out=newick:/phyloviz-web-platform/tree2.txt"
+    },
+    "children": [
+      "firstTreeUpload"
+    ]
+  },
+  {
+    "taskId": "firstTreeUpload",
+    "tool": "uploader",
+    "action": {
+      "command": " --file-path=/phyloviz-web-platform/tree1.txt --project-id=${projectId} --dataset-id=${datasetId} --workflow-id=${workflowId} --resource-type=tree --source-type=algorithm-distance-matrix --algorithm=${firstTreeAlgorithm} --distance-matrix-id=${distanceMatrixId} --parameters={}"
+    },
+    "children": [
+      "secondTreeUpload"
+    ]
+  },
+  {
+    "taskId": "secondTreeUpload",
+    "tool": "uploader",
+    "action": {
+      "command": " --file-path=/phyloviz-web-platform/tree2.txt --project-id=${projectId} --dataset-id=${datasetId} --workflow-id=${workflowId} --resource-type=tree --source-type=algorithm-distance-matrix --algorithm=${secondTreeAlgorithm} --distance-matrix-id=${distanceMatrixId} --parameters={}"
+    }
+  }
+]
 ```
 
-If the tools you need to not exist, you need to create them and their tool templates.
-If the tools you need do not do what you want, edit them.
+If the required tools do not exist, they need to be created along with their tool templates. If the existing tools do not meet the desired requirements, they should be edited accordingly.
 
-In this example, the tools already existed. However, for the purpose of the explanation, let's say instead of using two different tasks of the tool "uploader", we used one single task. I would need to change the "uploader" tool to take double of every argument, and inside of it, handle those arguments for each of the different trees. If instead I used a custom tool that does the same, I'd need to create a tool template for it.
+In this example, let's assume that the required tools already exist. However, for the purpose of explanation, let's say we used a single task of the "uploader" tool instead of two tasks. In that case, the "uploader" tool would need to be modified to handle the arguments for each of the different trees. If a custom tool with the same functionality were used, a tool template for it would need to be created.
 
-### Editing existing workflows
+### Editing Existing Workflows
 
-There are different possibilities of changes to be done to workflows.
-Let's say there's a new algorithm for tree computation that you want to support.
+There are multiple possibilities for making changes to existing workflows. For example, let's consider the scenario where you want to support a new algorithm for tree computation.
 
-If the library you are using has that algorithm and you already have a workflow that works on tree computation, if you built that workflow to generically work for any algorithm, you might only need to change the input argument schema to have that algorithm as an allowed value.
+If the library you are using already includes the desired algorithm and your existing workflow is designed to work generically for any algorithm, you may only need to modify the input argument schema to include the new algorithm as an allowed value.
 
 ```
-{
+    {
     "type": "compute-tree",
     "name": "Compute Tree",
-    "description": "Computes a tree, given an existing distance matrix of the dataset and the tree calculation algorithm.",
+    "description": "Computes a tree, given an existing distance matrix 
+    of the dataset and the tree calculation algorithm.",
     "arguments": {
       (...),
       "algorithm": {
@@ -130,25 +135,27 @@ If the library you are using has that algorithm and you already have a workflow 
           // Add new algorithm
         ]
       }
-    },
+    (...)
 ```
 
-If the version of the library you are using (e.g. phylolib) does not have that algorithm, you can't simply modify the argument schema to be accepting of that algorithm without making changes to what library you are using.
+You may also add new arguments related to the parametrization of the algorithm, and in that case, making use of the "required" field of the argument, to specify that it's not required for all instances of the workflow (as other algorithms may not use this new parameter); and also make use of the "prefix" field, and add it to the command line of the task.
 
-If there's a new version of the library you are using that has the algorithm, you only need to go to its tool template and change the docker image (if it changed).
+However, if the library you are using does not have the desired algorithm in its current version, simply modifying the argument schema to accept that algorithm will not suffice. In such cases, you may need to consider the following options:
 
-If the algorithm only exists as part of another library, or you simply want to use another library, you must create the tool template for it, and change the existing workflow template to instead use the new library. If the new library ends up not having all algorithms of the other library, or is worse than it at performance, you can create a workflow dedicated to this new library while keeping the other one intact. This allows us to keep supporting all algorithms all the time.
+1. If a new version of the library is available and it includes the desired algorithm, you can update the tool template for that library by changing the Docker image (if necessary).
+2. If the algorithm is part of another library or you want to use a different library altogether, you must create a new tool template for the new library. Additionally, you would need to modify the existing workflow template to use the new library instead. It's important to note that if the new library does not include all the algorithms from the previous library or if it performs worse in terms of performance, you can create a separate workflow specifically for the new library while keeping the existing one intact. This approach ensures continued support for all algorithms at all times.
 
-### Removing workflows
+### Removing Workflows
 
-The removal of a workflow simply involves deleting its workflow template.
+Removing a workflow is as simple as deleting its corresponding workflow template.
 
-### Synchronization with the frontend application
+### Frontend Changes
 
-Configuring workflows not only involves changing the documents and tools, but also synchorinzing with the frontend application, which is who actually creates the workflows:
+Configuring workflows may result in the deprecation of certain views in the frontend application. Therefore, it is necessary to make changes to the frontend to accommodate the modifications to the workflows. This involves creating or editing views that effectively call these workflows, with a particular focus on parametrization, which is closely tied to the chosen UI library, MUI, and its input components.
 
-- Addition of new workflows: Operations and views should be implemented in the frontend to invoke the newly added workflows.
-- Removing workflows: Operations and views for should be removed accordingly.
-- Renaming of existing workflows: The frontend should reflect the updated names of workflows.
-- Modification of input parameters: Views should be updated to accommodate changes in input parameters.
-- Changes to tasks within workflows: No further action is required, as the tasks are modified within the workflow.
+The specific changes required in the frontend depend on the nature of the workflow configuration:
+
+- If a new workflow is added (i.e., a new workflow template), the corresponding operation and/or view should be implemented to invoke it.
+- If an existing workflow is renamed, the frontend should reflect the updated name.
+- If the input parameters of an existing workflow are modified, the views should be updated accordingly to accommodate the changes.
+- If tasks are modified within a workflow, no further action is required in the frontend.
