@@ -3,32 +3,23 @@
 Welcome to the Deployment Guide for the PHYLOViZ Web Platform! This guide will provide you with step-by-step instructions on how to deploy the platform in your own environment. By following this guide, you'll be able to set up and configure the PHYLOViZ Web Platform to meet your specific requirements.
 
 ## Prerequisites
+Before proceeding with the deployment, ensure that you have the following prerequisites in place:
 
-Before proceeding with the deployment, make sure you have the following prerequisites in place:
-
-1. **Server Environment:** Ensure that you have a server or hosting environment available to deploy the PHYLOViZ Web Platform. This can be a physical or virtual server, cloud-based infrastructure, or a containerized environment.
-
-2. ... _this section is under construction_
+- Have Docker installed and running on your system.
+- Clone the PHYLOViZ Web Platform repository \cite{a2023_phyloviz}.
+- Clone the FLOWViZ repository, configure and deploy it following their provided tutorial.
+- Clone the PhyloDB repository, configure and deploy it following their provided tutorial.
+- Set up S3 buckets and ensure the file repository is functional.
 
 ## Deployment Steps
+Follow the steps below to deploy the application in a production environment:
 
-Follow these steps to deploy the PHYLOViZ Web Platform:
+1. Start with the configuration of the access management system (Keycloak) as described in the section [Authentication > Configuration](https://github.com/bodybuilders-team/phyloviz-web-platform/wiki/authentication#configuration).
+2. Configure the application.yml files with the appropriate settings, including the FLOWViZ, S3, and PhyloDB credentials.
+3. Ensure that the workflow templates of the application are also using the correct credentials for the respective data repositories. Tool templates should also be configured with the correct registry IP and network specific configurations.
+4. Launch the Docker containers for the PHYLOViZ Web Platform using the docker-compose.yml file.
 
-1. **Clone or Download the Repository:** Obtain the platform's source code by cloning the official repository or downloading the source code package from the designated source. Ensure that you have the latest stable version of the platform.
-
-2. **Configure the Environment:** Modify the configuration files to customize the platform according to your environment. Update settings such as the database connection details, server URLs, and other relevant configuration options.
-
-3. **Install Dependencies:** Install the required dependencies for the platform by following the provided instructions. Use package managers like pip, npm, or yarn to install Python and Node.js dependencies.
-
-4. **Database Setup:** Create a new database or use an existing one for the platform. Set up the necessary tables and indexes by running the provided database migration scripts.
-
-5. **Web Server Configuration:** Configure your web server to host the PHYLOViZ Web Platform. Set up virtual hosts, SSL certificates if necessary, and configure the appropriate routing rules to direct requests to the platform.
-
-6. **Start the Platform:** Start the platform by running the provided start scripts or commands. Ensure that the platform starts successfully without any errors or warnings.
-
-7. **Testing and Verification:** Access the deployed platform through a web browser and perform thorough testing. Verify that all the features, functionalities, and interactions are working as expected. Test different scenarios and workflows to ensure the platform's stability and reliability.
-
-8. **Monitoring and Maintenance:** Set up monitoring and logging mechanisms to track the platform's performance and detect any issues or anomalies. Establish a regular maintenance routine to apply updates, security patches, and perform backups as required.
+By following this deployment process, you will be able to set up and run our application in a production environment successfully. Make sure to carefully execute each step and address any configuration requirements specific to your deployment environment.
 
 ## Conclusion
 
