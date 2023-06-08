@@ -8,9 +8,17 @@ The PHYLOViZ Web Platform follows a flexible and extensible data model that can 
 
 2. **Dataset**: A dataset represents a collection of genetic or epidemiological data. It consists of samples or isolates and their associated attributes, such as genetic markers, patient information, and geographic location. Datasets provide the basis for performing phylogenetic analysis and visualization.
 
-3. ... _section under construction_
+3. **File**: Files are resources stored within a project and can be categorized as either Typing Data or Isolate Data. Typing Data files contain information about genetic markers or allelic profiles, while Isolate Data files contain information about individual isolates or samples. Each dataset in a project can reference a single Typing Data file and optionally reference a single Isolate Data file. Files are uploaded directly into the project and can be shared among datasets.
 
-Understanding the data model and its components will help you effectively structure and analyze your datasets in the PHYLOViZ Web Platform. For more detailed information on the data model and its usage, refer to the platform's documentation or consult our support team for assistance.
+4. **Distance Matrix**: A Distance Matrix represents the calculated distances between each pair of allelic profiles in a dataset. It is derived from the Typing Data and serves as the basis for assessing the relatedness between profiles. Multiple Distance Matrices can be generated using different distance functions or models.
+
+5. **Tree**: A Tree is the result of applying an inference algorithm to a Distance Matrix, generating a hierarchical representation of the allelic profiles. It shows the evolutionary relationships between the profiles and can be visualized as a phylogenetic tree. Multiple Trees can be created using different algorithms or distance matrices.
+
+6. **Tree Visualization**: A Tree Visualization or Tree View is a visual representation of a Tree, where a layout is applied to arrange the nodes and edges in a meaningful way. It allows for the exploration and analysis of the phylogenetic relationships in a visually informative manner. Multiple Tree Views can be created from a single Tree, each with different layouts or transformations applied.
+
+The entities described above form the basis of the data model used by the PHYLOViZ Web Platform. They provide a structured representation of genetic or epidemiological data and facilitate the organization, analysis, and visualization of datasets. The relationships between these entities allow users to navigate and explore the data efficiently.
+
+By understanding the data model and its components, users can effectively utilize the platform's features and leverage its capabilities for their data analysis and research purposes. For more detailed information on the data model and its usage, refer to the platform's documentation or consult the support team for assistance.
 
 # Workflow documents
 
