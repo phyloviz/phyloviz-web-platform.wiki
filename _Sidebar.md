@@ -7,6 +7,7 @@
 - [Comparison to others](comparison-to-others)
 
 ## Documentation 🗃️
+- [Architecture](architecture)
 - [API Documentation](api-documentation)
 - [Authentication](authentication)
 - [Data Model](data-model)
