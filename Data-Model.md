@@ -51,6 +51,10 @@ Each of the arguments on the schema have a type, which can be:
 
 "projectId" and "workflowId" are reserved arguments, which always replace the placeholders in the task, if they are present.
 
+<p align="center">
+<img src="https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/834669aa-1f34-410b-be32-d4b2c6c83da3" width="400px"/>
+</p>
+
 By utilizing workflow templates, users can easily create workflows with consistent structures and predefined behaviors.
 
 ## Tool Templates
