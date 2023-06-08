@@ -44,9 +44,7 @@ A: Yes, data security and privacy are top priorities for the PHYLOViZ Web Platfo
 **Q: Can I collaborate with other researchers using the PHYLOViZ Web Platform?**
 A: Yes, the PHYLOViZ Web Platform offers collaboration features that allow you to share and collaborate on projects with other researchers. You can control access permissions and collaborate in real-time on analyses and data interpretation.
 
-**Q: Can I
-
- export my analysis results from the PHYLOViZ Web Platform?**
+**Q: Can I export my analysis results from the PHYLOViZ Web Platform?**
 A: Yes, the PHYLOViZ Web Platform provides export options to download your analysis results in various formats, such as standard tree file formats (Newick, Nexus) and image formats (PNG, SVG). You can use these exported results for further analysis or publication.
 
 ## Support and Community
