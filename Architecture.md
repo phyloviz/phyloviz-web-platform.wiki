@@ -20,7 +20,9 @@ The backend application is composed of several microservices, each responsible f
 
 The Administration microservice handles projects and datasets management, including creation, retrieval, deletion, and editing. It communicates with data repositories and the metadata storage to perform these operations. The microservice supports operations such as creating, retrieving, editing, and deleting resources within projects and datasets, including distance matrices, trees, tree views, typing data, and isolate data.
 
-![image](https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/fadc482b-1eeb-4ce3-b2fa-ce0d4175b75d)
+<p align="center">
+<img src="https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/fadc482b-1eeb-4ce3-b2fa-ce0d4175b75d" width="400px"/>
+</p>
 
 
 ### FileTransfer Microservice
