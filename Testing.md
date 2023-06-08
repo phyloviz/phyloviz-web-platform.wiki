@@ -1,6 +1,6 @@
 # Testing for the PHYLOViZ Web Platform
 
-Welcome to the "Testing" page for the PHYLOViZ Web Platform! This page provides information on how to effectively test the platform and ensure its functionality. Testing is an essential part of the development process, and it helps identify and fix issues, ensuring a smooth and reliable user experience.
+Welcome to the Testing page for the PHYLOViZ Web Platform! This page provides information on how to effectively test the platform and ensure its functionality. Testing is an essential part of the development process, and it helps identify and fix issues, ensuring a smooth and reliable user experience.
 
 ## Types of Testing
 
