@@ -8,18 +8,6 @@ PHYLOViZ is a desktop application widely used for phylogenetic analysis. It offe
 
 PHYLOViZ Online, the web version of PHYLOViZ, operates in a web environment and eliminates the need for software downloads. It provides transformations for visualization but lacks customization options for inference algorithms and layouts. Similar to the desktop version, the visualization scalability for large datasets remains a challenge. Moreover, PHYLOViZ Online lacks modularity and supports only a limited set of algorithms.
 
-## GrapeTree
-
-GrapeTree is a tool that facilitates the analysis of large numbers of allelic profiles. It features a "GrapeTree Layout" algorithm, enabling interactive visualizations of large trees within a web browser. Additionally, GrapeTree implements a minimum spanning tree algorithm (MSTree V2) for reconstructing genetic relationships. While GrapeTree is useful for specific genomic analyses, it focuses primarily on bacterial pathogens and is not as comprehensive in terms of phylogenetic analysis capabilities.
-
-## Phylogeny.fr and NGPhylogeny.fr
-
-Phylogeny.fr is a web service dedicated to reconstructing and analyzing phylogenetic relationships between molecular sequences. It runs various bioinformatics programs to generate robust phylogenetic trees from input sequences. However, Phylogeny.fr and its upgraded version, NGPhylogeny.fr, do not offer flexibility in choosing tree visualization layouts and provide a limited set of inference algorithms. This lack of customization options limits the analysis of phylogenetic data using these services.
-
-## SplitsTree
-
-SplitsTree is a widely used application for computing unrooted phylogenetic networks from molecular sequence data. It offers various methods for computing phylogenetic trees or networks. However, SplitsTree primarily focuses on the network-based approach and does not provide extensive customization options for layout or inference algorithms.
-
 ## Advantages of PHYLOViZ Web Platform
 
 PWP addresses the limitations of existing tools and platforms by offering a comprehensive set of features and improvements. Here are some key advantages of PWP over other alternatives:
