@@ -17,7 +17,7 @@
 ## How To 🤔
 - [Customize Workflows](customize-workflows)
 - [Customize Data Repositories](customize-data-repos)
-- [Contribute](https://github.com/bodybuilders-team/phyloviz-web-platform/blob/master/docs/CONTRIBUTING.md)
+- [Contribute](https://github.com/phyloviz/phyloviz-web-platform/blob/master/docs/CONTRIBUTING.md)
 
 ## Additional Information ℹ️
 - [Roadmap](roadmap)
