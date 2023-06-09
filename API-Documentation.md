@@ -8,7 +8,7 @@ To ensure secure access to the platform's API resources, authentication is requi
 
 ## API Endpoints
 
-The PHYLOViZ Web Platform exposes a range of API endpoints that allow you to interact with its features and retrieve relevant data. These endpoints are designed to facilitate data retrieval, manipulation, and analysis. To explore the available endpoints and their functionalities, please refer to the [API specification](https://github.com/bodybuilders-team/phyloviz-web-platform/blob/master/docs/api-definition.yml) provided in the platform's repository.
+The PHYLOViZ Web Platform exposes a range of API endpoints that allow you to interact with its features and retrieve relevant data. These endpoints are designed to facilitate data retrieval, manipulation, and analysis. To explore the available endpoints and their functionalities, please refer to the [API specification](https://github.com/phyloviz/phyloviz-web-platform/blob/master/docs/api-definition.yml) provided in the platform's repository.
 
 The API definition provides detailed information about each endpoint, including the required parameters, request formats, and response structures. It serves as a reference guide for developers integrating with the platform's API.
 
