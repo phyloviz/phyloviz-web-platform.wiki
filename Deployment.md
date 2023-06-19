@@ -18,7 +18,8 @@ Follow the steps below to deploy the application in a production environment:
 2. Configure the application.yml files with the appropriate settings, including the FLOWViZ, S3, and PhyloDB credentials.
 3. Ensure that the workflow templates of the application are also using the correct credentials for the respective data repositories. Tool templates should also be configured with the correct registry IP and network specific configurations.
 4. Build the microservices.
-5. Launch the Docker containers for the PHYLOViZ Web Platform using the docker-compose.yml file.
+5. Run "npm run build" in src/frontend.
+6. Launch the Docker containers for the PHYLOViZ Web Platform using the docker-compose.yml file.
 
 By following this deployment process, you will be able to set up and run our application in a production environment successfully. Make sure to carefully execute each step and address any configuration requirements specific to your deployment environment.
 
