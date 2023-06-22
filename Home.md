@@ -6,8 +6,6 @@
 
 Welcome to the official wiki of the PHYLOViZ Web Platform! This wiki serves as a comprehensive resource to help you understand, utilize, and contribute to the development of the platform. Whether you're a new user or a seasoned expert, this wiki is designed to provide you with all the necessary information to get started, troubleshoot issues, and explore advanced features.
 
-If you want to delve deeper into the project, we invite you to explore the project's final report, available [here](https://github.com/phyloviz/phyloviz-web-platform/blob/master/docs/report.pdf). This report offers detailed insights into the development process, methodologies used, and the overall architecture of the PHYLOViZ Web Platform.
-
 If you're looking for additional resources related to the PHYLOViZ Web Platform, we have you covered. In the [`docs/`](https://github.com/phyloviz/phyloviz-web-platform/tree/master/docs) folder located in the root of the repository, you'll find a variety of useful materials, like a poster, presentations, the OpenAPI specification, and other resources.
 
 ## Overview 🔎
