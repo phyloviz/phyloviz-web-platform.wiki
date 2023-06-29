@@ -82,6 +82,6 @@ Workflow instances represent the actual execution or non-execution state of work
 
 Workflow instances provide insights into the execution and results of workflows, facilitating better integration with the application.
 
-![image](https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/7a9b892b-3211-4226-9982-0adf0e1ffb09)
+![image](https://github.com/phyloviz/phyloviz-web-platform/assets/74548852/5f32e51b-3aa3-4c60-b04a-46d20ebc0304)
 
 We hope this overview of the data model provides you with a solid foundation for working with the PHYLOViZ Web Platform and maximizing its capabilities in analyzing and visualizing your genetic or epidemiological data.
