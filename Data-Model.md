@@ -17,7 +17,7 @@ The PHYLOViZ Web Platform follows a flexible and extensible data model that can 
 6. **Tree Visualization**: A Tree Visualization or Tree View is a visual representation of a Tree, where a layout is applied to arrange the nodes and edges in a meaningful way. It allows for the exploration and analysis of the phylogenetic relationships in a visually informative manner. Multiple Tree Views can be created from a single Tree, each with different layouts or transformations applied.
 
 <p align="center">
-<img src="https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/e499c61b-f94c-4d39-b3f8-f44a85625fa7" width="400px"/>
+<img src="https://github.com/phyloviz/phyloviz-web-platform/assets/74548852/2cdd8df9-e3b4-4015-9190-b8381a782b9b" width="400px"/>
 </p>
 
 The entities described above form the basis of the data model used by the PHYLOViZ Web Platform. They provide a structured representation of genetic or epidemiological data and facilitate the organization, analysis, and visualization of datasets. The relationships between these entities allow users to navigate and explore the data efficiently.
