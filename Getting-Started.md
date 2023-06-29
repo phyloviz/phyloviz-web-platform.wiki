@@ -46,6 +46,7 @@ To start working with your data, you'll need to create a new project. Follow the
 
 2. Fill in the project details, such as the name and description;
 3. Click "Create" to create your project.
+
 ![image](https://github.com/phyloviz/phyloviz-web-platform/assets/74548852/d2962667-4b6f-4756-a7af-b62d6d31e02b)
 
 
