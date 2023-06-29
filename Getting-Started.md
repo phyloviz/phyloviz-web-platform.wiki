@@ -34,7 +34,7 @@ Once you have logged in to the platform, you can easily navigate through the int
 
 By utilizing the navigation features and exploring these different sections of the interface, you can efficiently work with your data, manage projects, and access relevant resources.
 
-![image](https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/6e52f191-5f37-4115-a3e7-558f045d11b0)
+![image](https://github.com/phyloviz/phyloviz-web-platform/assets/74548852/fb5aff61-5941-43bf-bc48-37711eecb1b4)
 
 
 ## Creating your First Project
@@ -42,10 +42,11 @@ By utilizing the navigation features and exploring these different sections of t
 To start working with your data, you'll need to create a new project. Follow these steps:
 
 1. From the homepage or the navigation bar, click on "New Project";
-![image](https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/27cea91d-90dd-412a-aad1-c976293b42cf)
+![image](https://github.com/phyloviz/phyloviz-web-platform/assets/74548852/371db9dd-de66-4a66-802b-ffe7d6a82d6a)
+
 2. Fill in the project details, such as the name and description;
 3. Click "Create" to create your project.
-![image](https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/a6059595-0f16-4e03-b40c-932650ffb410)
+![image](https://github.com/phyloviz/phyloviz-web-platform/assets/74548852/d2962667-4b6f-4756-a7af-b62d6d31e02b)
 
 
 Congratulations! You have successfully created your first project on the PHYLOViZ Web Platform.
@@ -53,10 +54,10 @@ Congratulations! You have successfully created your first project on the PHYLOVi
 Upon creating a project, you will be redirected to the project page, where you can begin creating your datasets and performing your phylogenetic analysis tasks. This page serves as the central hub for managing and organizing your project-specific data and analyses.
 
 You can access the project and any existing projects by clicking on the "Open Project" button. 
-![image](https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/e5fc8e56-4717-4259-92fc-b3e3543bbec2)
+![image](https://github.com/phyloviz/phyloviz-web-platform/assets/74548852/57f87daf-a5c9-47d4-93b0-730fd290a976)
 
 This button will redirect you to the list of available projects. From there, you can select and open the desired project to access its respective project page.
-![image](https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/b653ce03-b3b2-4a18-a6d4-5ee9e245ea8c)
+![image](https://github.com/phyloviz/phyloviz-web-platform/assets/74548852/b8a06e01-d4ee-424c-9189-7cc075ba3cd7)
 
 
 ## Next Steps
