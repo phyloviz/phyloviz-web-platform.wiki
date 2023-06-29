@@ -9,16 +9,16 @@ Follow these steps to create your account:
 
 1. Go to the platform's homepage at [web.phyloviz.net](web.phyloviz.net);
 2. Click on the "Sign Up" button to begin the registration process (you can also sign in with your Google or GitHub account);
-![image](https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/60384a6a-9224-46b0-a08c-a184496bc3fd)
+![image](https://github.com/phyloviz/phyloviz-web-platform/assets/74548852/1ff72d28-85b8-40e8-8c2d-33af41d5814a)
+
 3. Provide your email address and create a strong password for your account;
 4. Complete any additional registration fields as required;
 5. Click "Sign Up" to create your account.
-![image](https://github.com/phyloviz/phyloviz-web-platform/assets/74548852/c3ebf289-0370-44f9-8413-a8b03309a394)
+![image](https://github.com/phyloviz/phyloviz-web-platform/assets/74548852/b523b1bf-b0a1-4b49-afde-55d743a31de1)
 
 If you already have an account, or if you prefer to sign in using your Google or GitHub credentials, you can easily do so on our "Sign In" page:
 
-![image](https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/9c8f93f2-5472-41ac-b02a-da825a8d8e60)
-
+![image](https://github.com/phyloviz/phyloviz-web-platform/assets/74548852/c903e426-8d12-427d-b26c-2e2ae17e3c95)
 
 Congratulations! You now have are authenticated on the PHYLOViZ Web Platform.
 
