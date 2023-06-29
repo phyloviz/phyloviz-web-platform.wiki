@@ -13,7 +13,7 @@ Follow these steps to create your account:
 
 3. Provide your email address and create a strong password for your account;
 4. Complete any additional registration fields as required;
-5. Click "Sign Up" to create your account.
+5. Click "Register" to create your account.
 ![image](https://github.com/phyloviz/phyloviz-web-platform/assets/74548852/b523b1bf-b0a1-4b49-afde-55d743a31de1)
 
 If you already have an account, or if you prefer to sign in using your Google or GitHub credentials, you can easily do so on our "Sign In" page:
