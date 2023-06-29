@@ -14,8 +14,6 @@ The PHYLOViZ Web Platform undergoes various types of testing to ensure its quali
 
 * **Performance Testing:** Performance testing evaluates the platform's performance under different load conditions. It measures response times, resource usage, and scalability to ensure the platform can handle a significant number of users and datasets without performance degradation.
 
-* **Security Testing:** Security testing assesses the platform's security measures and identifies vulnerabilities or potential risks. It ensures that user data and sensitive information are protected and the platform adheres to industry-standard security practices.
-
 ## How to Contribute to Testing
 
 As a user, you can contribute to the testing process of the PHYLOViZ Web Platform by providing valuable feedback and reporting any issues or bugs you encounter. Here are some ways you can contribute:
