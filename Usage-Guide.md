@@ -17,29 +17,29 @@ To get started with your analysis, you need to create a project. A project serve
 1. From the homepage or the navigation bar, click on "New Project";
 
 <p align="center">
-  <img src="https://github.com/phyloviz/phyloviz-web-platform/assets/74548852/371db9dd-de66-4a66-802b-ffe7d6a82d6a"/>
+  <img src="https://github.com/phyloviz/phyloviz-web-platform/assets/74548852/371db9dd-de66-4a66-802b-ffe7d6a82d6a" alt="New Project Button"/>
 </p>
 
 2. Fill in the project details, such as the name and description;
 3. Click "Create" to create your project.
 
 <p align="center">
-  <img src="https://github.com/phyloviz/phyloviz-web-platform/assets/74548852/d2962667-4b6f-4756-a7af-b62d6d31e02b"/>
+  <img src="https://github.com/phyloviz/phyloviz-web-platform/assets/74548852/d2962667-4b6f-4756-a7af-b62d6d31e02b" alt="Create Project"/>
 </p>
 
 Upon creating a project, you will be redirected to the project page, where you can begin uploading files, creating your datasets and performing your phylogenetic analysis tasks. This page serves as the central hub for managing and organizing your project-specific data and analyses.
 <p align="center">
-  <img src="https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/3ef0b282-d6ef-4d8f-b1ea-13351db5e1a4"/>
+  <img src="https://github.com/phyloviz/phyloviz-web-platform/assets/74548852/057609e6-3e7a-42a4-a914-16698e4a7df0" alt="Project Page"/>
 </p>
 
 You can access the project and any existing projects by clicking on the "Open Project" button. 
 <p align="center">
-  <img src="https://github.com/phyloviz/phyloviz-web-platform/assets/74548852/57f87daf-a5c9-47d4-93b0-730fd290a976"/>
+  <img src="https://github.com/phyloviz/phyloviz-web-platform/assets/74548852/57f87daf-a5c9-47d4-93b0-730fd290a976" alt="Open Project Button"/>
 </p>
 
 This button will redirect you to the list of available projects. From there, you can select and open the desired project to access its respective project page.
 <p align="center">
-  <img src="https://github.com/phyloviz/phyloviz-web-platform/assets/74548852/b8a06e01-d4ee-424c-9189-7cc075ba3cd7"/>
+  <img src="https://github.com/phyloviz/phyloviz-web-platform/assets/74548852/ef672b0f-2df8-424f-bb37-735a8abfddde" alt="List of Projects"/>
 </p>
 
 ## Uploading Files
@@ -49,14 +49,13 @@ With your project open, you can navigate to the "Upload Files" section to upload
 1. Navigate to the "Upload Files" page;
 2. Select and upload your data files.
 <p align="center">
-  <img src="https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/1cb82394-4e47-4af1-afff-7416eb42856a"/>
+  <img src="https://github.com/phyloviz/phyloviz-web-platform/assets/74548852/4683250d-113c-4b85-b3a1-e96d3d25a8a2" alt="Upload Files Screen"/>
 </p>
-
 
 Once the upload is complete, the files will appear in the project structure and can be included in datasets.
 
 <p align="center">
-  <img src="https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/f26e594e-d9be-46ed-9e82-2f32e7c85905"/>
+  <img src="https://github.com/phyloviz/phyloviz-web-platform/assets/74548852/51183a2c-4e5e-45cb-ae1d-b91d34841176" alt="Files in File Structure"/>
 </p>
 
 ## Managing Datasets
