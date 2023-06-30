@@ -109,7 +109,7 @@ In addition to performing phylogenetic analysis, the PHYLOViZ Web Platform offer
 
 * **Isolate Data:** Explore individual isolates or samples within your dataset and visualize their attributes, such as metadata or genetic characteristics. This enables a detailed examination of specific samples and their relationships.
 <p align="center">
-  <img src="https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/3c25a63d-b56d-4895-87bd-e69f4ada7151" alt="Isolate Data View"/>
+  <img src="https://github.com/phyloviz/phyloviz-web-platform/assets/74548852/f2732891-0348-47c8-b898-a5a48092d4a4" alt="Isolate Data View"/>
 </p>
 
 * **Distance Matrices:** Visualize distance matrices, which represent the genetic distances between pairs of samples in your dataset. Distance matrices provide a comprehensive overview of the genetic relatedness and diversity within your data.
@@ -117,9 +117,8 @@ In addition to performing phylogenetic analysis, the PHYLOViZ Web Platform offer
 * **Phylogenetic Trees:** Visualize the constructed phylogenetic trees that represent the evolutionary relationships among the samples. Phylogenetic trees enable the identification of ancestral relationships and the exploration of branching patterns. Customize the visualization of phylogenetic trees by applying various transformations. You can adjust the layout, modify branch support values, and annotate the tree with additional information. This flexibility allows for the customization and tailored exploration of the phylogenetic tree visualization.
 
 <p align="center">
-  <img src="https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/d58030bb-be85-4a04-85f4-dfcb51401bf7" alt="Tree View"/>
+  <img src="https://github.com/phyloviz/phyloviz-web-platform/assets/74548852/7b2e0838-9dec-42ac-b2d6-4e825a66b317" alt="Tree View"/>
 </p>
-
 
 To further enhance your data exploration, the platform provides features such as search, filtering, and sorting. These tools enable you to navigate and analyze your data effectively, focusing on specific subsets or attributes of interest. By leveraging these features, you can uncover hidden patterns, identify outliers, and gain deeper insights into your phylogenetic data.
 
