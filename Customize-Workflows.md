@@ -50,7 +50,7 @@ To add a new workflow, several steps are required. As an example, let's add a ne
 
     1.3. **Add all the necessary tasks to the template:** Include each task with the appropriate tool (referencing its tool template) and the corresponding command to execute. Each command may contain placeholders that are replaced with input arguments during workflow creation. Specify the order of execution by including the name of the task to run afterward in the "children" field of the preceding task.
 
-    For this example, this includes: one task for downloading the distance matrix; two tasks, each for calculating a tree using a different algorithm based on the arguments (_firstTreeAlgorithm_ and _secondTreeAlgorithm_); two tasks, one for each tree, to upload the trees to S3 and create their metadata, which includes the algorithm used.~
+    For this example, this includes: one task for downloading the distance matrix; two tasks, each for calculating a tree using a different algorithm based on the arguments (_firstTreeAlgorithm_ and _secondTreeAlgorithm_); two tasks, one for each tree, to upload the trees to S3 and create their metadata, which includes the algorithm used.
 
     ```
     "tasks": [
