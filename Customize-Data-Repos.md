@@ -12,18 +12,21 @@ The PHYLOViZ Web Platform allows for customization of data repositories, providi
 
 ## Using a Custom Data Repository
 
-To seamlessly integrate repositories with different interfaces into the platform, adapters play a crucial role. Adapters transform or adapt existing code to conform to a common interface, ensuring compatibility between repositories and the platform. This approach, known as the Adapter design pattern, allows for the utilization of a variety of repositories without impacting the platform's core business logic. In the context of the PHYLOViZ Web Platform, the code for access to the data repositories can be referred to as "adapters," emphasizing their ability to adapt existing repositories to the common interface.
+To seamlessly integrate repositories with different interfaces into the platform, adapters play a crucial role. Adapters transform or adapt existing code to conform to a common interface, ensuring compatibility between repositories and the platform. This approach, known as the Adapter design pattern, allows for the utilization of a variety of repositories without impacting the platform's core business logic. In the context of the PHYLOViZ Web Platform, the code for accessing the data repositories can be referred to as "adapters," emphasizing their ability to adapt existing repositories to the common interface.
 
-To incorporate a new data repository into the platform, some code in the backend application needs to be added for each of the resources that will have operations supported by this new repository. So, for each (affected) resource:
-* Add a new class following DataRepository interface - implements the methods to be called by the service layer, each method properly adapting the access code to the platform's data model contract.
-* Add a new class following DataRepositorySpecificData interface - specifies what data is stored within the metadata of the resource to identify the resource in the repository and provide information for its access.
-* Add a new constant to the enum RepositoryId, that globally identifies the repository.
+To incorporate a new data repository into the platform, the following steps need to be followed for each affected resource:
 
-For example, to add a new repository able to handle trees, add a new TreeDataRepository, new TreeDataRepositorySpecificData, and a new constant on the TreeRepositoryId enum.
+1. **Create a New Data Repository Class**: Add a new class that follows the `DataRepository` interface. This class should implement the methods to be called by the service layer, with each method properly adapting the access code to the platform's data model contract.
 
-Lastly, that new code needs to be registered in the configuration to make the new data repository accessible by the microservices (API). To do this, go to the DataRepositoryConfig.java file and add the new bean.
+2. **Define Data Repository Specifics**: Add a new class following the `DataRepositorySpecificData` interface. This class specifies what data is stored within the metadata of the resource to identify it in the repository and provide information for its access.
 
-If intended, the repository should also be integrated in the workflow tasks/tools.
+3. **Identify the Repository**: Add a new constant to the enum `RepositoryId`, which globally identifies the new repository.
+
+For example, if you want to add a new repository that handles trees, you would create a new `TreeDataRepository` class, a new `TreeDataRepositorySpecificData` class, and a new constant in the `TreeRepositoryId` enum.
+
+Finally, register the new code in the configuration to make the new data repository accessible by the microservices (API). To do this, navigate to the `DataRepositoryConfig.java` file and add the new bean.
+
+If desired, the repository should also be integrated into the workflow tasks/tools.
 
 ## Customization for Enhanced Functionality
 
