@@ -21,6 +21,10 @@ To incorporate a new data repository into the platform, some code in the backend
 
 For example, to add a new repository able to handle trees, add a new TreeDataRepository, new TreeDataRepositorySpecificData, and a new constant on the TreeRepositoryId enum.
 
+Lastly, that new code needs to be registered in the configuration to make the new data repository accessible by the microservices (API). To do this, go to the DataRepositoryConfig.java file and add the new bean.
+
+If intended, the repository should also be integrated in the workflow tasks/tools.
+
 ## Customization for Enhanced Functionality
 
 Custom data repositories offer enhanced functionality and performance for specific use cases. For example, when efficient storage and retrieval of distance matrices are required, incorporating a repository optimized for this purpose can provide significant advantages. By selectively utilizing specialized repositories alongside the default repositories, users can achieve more effective solutions tailored to their specific requirements.
