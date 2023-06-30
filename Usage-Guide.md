@@ -104,7 +104,7 @@ In addition to performing phylogenetic analysis, the PHYLOViZ Web Platform offer
 
 * **Typing Data:** Visualize the genetic typing information associated with your samples, such as allele profiles or sequence types.
 <p align="center">
-  <img src="https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/e22b50b1-bd9e-457d-8430-ea0aa544051c" alt="Typing Data View"/>
+  <img src="https://github.com/phyloviz/phyloviz-web-platform/assets/74548852/277472b2-374d-48be-976a-5c64c90a8c7e" alt="Typing Data View"/>
 </p>
 
 * **Isolate Data:** Explore individual isolates or samples within your dataset and visualize their attributes, such as metadata or genetic characteristics. This enables a detailed examination of specific samples and their relationships.
