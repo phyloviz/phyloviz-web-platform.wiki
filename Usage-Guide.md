@@ -65,16 +65,16 @@ After uploading your files, you can create datasets for analysis. Follow these s
 1. Navigate to the "Create Dataset" page.
 2. Fill in the dataset details, such as the name and description;
 3. Choose the files to include in the dataset;
-4. Click "Create Dataset" to create your dataset.
+4. Click "Finish" to create your dataset.
 
 <p align="center">
-  <img src="https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/30e12c42-66d7-467b-8f6b-c50ff6b6f6c8"/>
+  <img src="https://github.com/phyloviz/phyloviz-web-platform/assets/74548852/6f9c31a6-b27c-4421-9a01-7b6568c04428" alt="Dataset Creation"/>
 </p>
 
 With your dataset created, you can proceed to perform phylogenetic analysis tasks.
 
 <p align="center">
-  <img src="https://github.com/bodybuilders-team/phyloviz-web-platform/assets/74548852/dd0fec63-7b6a-481e-8bf3-9cc826368601"/>
+  <img src="https://github.com/phyloviz/phyloviz-web-platform/assets/74548852/d5f16fce-9a20-4cdb-8d2f-822cd22e12d0" alt="Dataset Menu"/>
 </p>
 
 ## Performing Phylogenetic Analysis
