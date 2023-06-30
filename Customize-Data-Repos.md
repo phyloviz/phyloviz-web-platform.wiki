@@ -12,16 +12,17 @@ The PHYLOViZ Web Platform allows for customization of data repositories, providi
 
 ## Using a Custom Data Repository
 
-[_section under construction_: Provide a step-by-step guide here on how to use a custom data repository in the PHYLOViZ Web Platform. Include information such as prerequisites, setup instructions, and configuration steps. If you don't have specific information on this topic, you can leave this section blank or provide a general overview.]
+To seamlessly integrate repositories with different interfaces into the platform, adapters play a crucial role. Adapters transform or adapt existing code to conform to a common interface, ensuring compatibility between repositories and the platform. This approach, known as the Adapter design pattern, allows for the utilization of a variety of repositories without impacting the platform's core business logic. In the context of the PHYLOViZ Web Platform, the code for access to the data repositories can be referred to as "adapters," emphasizing their ability to adapt existing repositories to the common interface.
 
-## Adaptation with Adapters
+To incorporate a new data repository into the platform, some code in the backend application needs to be added for each of the resources that will have operations supported by this new repository. So, for each (affected) resource:
+* Add a new class following DataRepository interface - implements the methods to be called by the service layer, each method properly adapting the access code to the platform's data model contract.
+* Add a new class following DataRepositorySpecificData interface - specifies what data is stored within the metadata of the resource to identify the resource in the repository and provide information for its access.
+* Add a new constant to the enum RepositoryId, that globally identifies the repository.
 
-To seamlessly integrate repositories with different interfaces into the platform, adapters play a crucial role. Adapters transform or adapt existing code to conform to a common interface, ensuring compatibility between repositories and the platform. This approach, known as the Adapter design pattern, allows for the utilization of a variety of repositories without impacting the platform's core business logic. In the context of the PHYLOViZ Web Platform, the data repositories can be referred to as "adapters," emphasizing their ability to adapt existing repositories to the common interface.
+For example, to add a new repository able to handle trees, add a new TreeDataRepository, new TreeDataRepositorySpecificData, and a new constant on the TreeRepositoryId enum.
 
 ## Customization for Enhanced Functionality
 
 Custom data repositories offer enhanced functionality and performance for specific use cases. For example, when efficient storage and retrieval of distance matrices are required, incorporating a repository optimized for this purpose can provide significant advantages. By selectively utilizing specialized repositories alongside the default repositories, users can achieve more effective solutions tailored to their specific requirements.
-
-[_section under construction_: Include any additional information, tips, or best practices related to custom data repositories if applicable.]
 
 By leveraging the customization capabilities of data repositories, users of the PHYLOViZ Web Platform can efficiently store, manage, and retrieve phylogenetic data in a manner that aligns with their unique research needs.
