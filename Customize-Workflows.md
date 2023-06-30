@@ -145,6 +145,28 @@ There are multiple possibilities for making changes to existing workflows. For e
 
 If the library you are using already includes the desired algorithm and your existing workflow is designed to work generically for any algorithm, you may only need to modify the input argument schema to include the new algorithm as an allowed value.
 
+    {
+      "type": "compute-tree",
+      "name": "Compute Tree",
+      "description": "Computes a tree, given an existing distance matrix of the dataset and the tree calculation algorithm.",
+      "arguments": {
+        "datasetId": {
+          "type": "datasetId"
+        },
+        "distanceMatrixId": {
+          "type": "distanceMatrixId"
+        },
+        "algorithm": {
+        "type": "string",
+        "allowed-values": [
+          "goeburst",
+          "edmonds",
+          "sl",
+          // Add new algorithm (new allowed value)
+        ]
+      }
+    }
+
 You may also add new arguments related to the parametrization of the algorithm, and in that case, making use of the "required" field of the argument, to specify that it's not required for all instances of the workflow (as other algorithms may not use this new parameter); and also make use of the "prefix" field, and add it to the command line of the task.
 
 However, if the library you are using does not have the desired algorithm in its current version, simply modifying the argument schema to accept that algorithm will not suffice. In such cases, you may need to consider the following options:
