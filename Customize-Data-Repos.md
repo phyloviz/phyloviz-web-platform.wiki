@@ -24,7 +24,7 @@ To incorporate a new data repository into the platform, the following steps need
 
 For example, if you want to add a new repository that handles trees, you would create a new `TreeDataRepository` class, a new `TreeDataRepositorySpecificData` class, and a new constant in the `TreeRepositoryId` enum.
 
-Finally, register the new code in the configuration to make the new data repository accessible by the microservices (API). To do this, navigate to the `DataRepositoryConfig.java` file and add the new bean.
+Finally, register the new code in the configuration to make the new data repository accessible by the microservices (API). To do this, navigate to the `DataRepositoryConfig.java` file and add the new beans to the maps, linking each of the created classes to the `RepositoryId`.
 
 If desired, the repository should also be integrated into the workflow tasks/tools.
 
