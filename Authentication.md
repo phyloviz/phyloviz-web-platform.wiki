@@ -49,7 +49,7 @@ To configure the authentication components, follow these steps:
 
 ### Configure the Keycloak Server:
 
-1. Log in to the Keycloak server administration console (localhost:8082).
+1. Log in to the Keycloak server administration console (localhost:8082) with username admin and password admin.
 2. Navigate to the "phyloviz-web-platform" realm, in the dropdown menu above manage.
 3. Click on "Clients" in the left-hand menu.
 4. Select the "phyloviz-web-platform-client" client.
