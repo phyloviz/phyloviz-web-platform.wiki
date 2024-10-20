@@ -50,7 +50,7 @@ To configure the authentication components, follow these steps:
 ### Configure the Keycloak Server:
 
 1. Log in to the Keycloak server administration console.
-2. Navigate to the realm where you want to create the client.
+2. Navigate to the "phyloviz-web-platform" realm, in the dropdown menu above manage.
 3. Click on "Clients" in the left-hand menu.
 4. Select the "phyloviz-web-platform-client" client.
 5. In the "Credentials" tab, click "Save", "Regenerate Secret", and then copy the "Secret" value to your clipboard.
