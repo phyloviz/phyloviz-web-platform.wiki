@@ -57,8 +57,7 @@ To configure the authentication components, follow these steps:
 
 ### Configure the Spring Gateway and Microservices:
 
-1. Configure the password of Redis in "redis/redis.conf" and the Redis credentials in the "application.yml" of the gateway.
-2. Open the "application.yml" file in "shared" folder and the gateway, and replace the client-secret property with the "Secret" from the Keycloak client.
+1. Open the "application.yml" file in "shared" folder and the gateway, and replace the client-secret property with the "Secret" from the Keycloak client.
 
 By following these configuration steps, you will ensure the proper setup of the Keycloak server, Spring Cloud Gateway, and microservices for authentication within the PHYLOViZ Web Platform.
 
