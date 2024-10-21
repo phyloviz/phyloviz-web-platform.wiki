@@ -3,24 +3,77 @@
 Welcome to the Deployment Guide for the PHYLOViZ Web Platform! This guide will provide you with step-by-step instructions on how to deploy the platform in your own environment. By following this guide, you'll be able to set up and configure the PHYLOViZ Web Platform to meet your specific requirements.
 
 ## Prerequisites
-Before proceeding with the deployment, ensure that you have the following prerequisites in place:
 
-- Have Docker installed and running on your system.
-- Clone the PHYLOViZ Web Platform repository \cite{a2023_phyloviz}.
-- Set up S3 buckets and ensure the file repository is functional.
+Before proceeding with the deployment, **ensure** that you have the following prerequisites in place.
+
+- ⚠️ **Operating System Requirements:**
+  - Primary support: Ubuntu 24.04 (only version confirmed to work 100%)
+  - Minimum requirement: Ubuntu 22.04
+  - Windows support: Available through [WSL](https://ubuntu.com/desktop/wsl) (use the `wsl` branch) - scripts and commands must be executed entirely through a WSL terminal
+
+- **Required Software:**
+  - [Docker](https://www.docker.com/) (installed and running)
+  
+- **Storage Configuration:**
+  - S3-compatible storage with access credentials
+  - Example configuration (application-shared.yml):
+    ```
+    s3:
+      access-key-id: AKIAIOSFODNN7EXAMPLE
+      secret-access-key: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+      bucket: phyloviz-web-platform
+      region: eu-west-3
+      endpoint: https://s3.eu-west-3.amazonaws.com
+    ```
+    Note: We use AWS S3 directly, but any S3-compatible storage that supports access via key ID and secret access key will work.
 
 ## Deployment Steps
-Follow the steps below to deploy the application in a production environment:
+
+First, clone the PHYLOViZ Web Platform repository:
+```bash
+git clone https://github.com/phyloviz/phyloviz-web-platform.git
+```
+If using `wsl` branch:
+```bash
+git clone --branch wsl https://github.com/phyloviz/phyloviz-web-platform.git
+```
+
+Then, inside the repository (e.g. `cd phyloviz-web-platform`), follow the steps below to deploy the application in a production environment:
 
 1. `cd scripts`
 2. `./phylodb_setup.sh`
-3. `./flowviz_setup.sh` (don't forget to do the manual steps that flowviz_setup.sh demands during execution
-4. `cd ..`
-4. `docker compose up keycloak -d`
-5. Start with the configuration of the access management system (Keycloak) as described in the section [Authentication > Configuration](https://github.com/phyloviz/phyloviz-web-platform/wiki/authentication#configuration).
-6. Configure the application.yml files with the the client secret from keycloak tutorial and AWS S3 (You need to create an s3 bucket).
-7. `./start.sh`
-9. Open localhost:8083, and follow the demo (https://www.youtube.com/watch?v=761A27KgHIY), make sure to register before sign in, and use the typing and isolate data present in the data folder.
+
+    *We are using the PhyloDB fork: https://github.com/devandrepascoa/phyloDB.git*
+3. `./flowviz_setup.sh` (don't forget to do the [manual steps](https://github.com/devandrepascoa/FLOWViZ?tab=readme-ov-file#manual-setup) [[wsl version](https://github.com/devandrepascoa/FLOWViZ/tree/wsl?tab=readme-ov-file#manual-setup) that flowviz_setup.sh demands during execution)
+
+   *We are using the FLOWViZ fork: https://github.com/devandrepascoa/FLOWViZ.git*
+4. Go to the repository's root folder (where a `docker-compose-yml` is located).
+5. `docker compose up keycloak -d`
+6. Start with the configuration of the access management system (Keycloak) as described in the section [Authentication > Configuration](https://github.com/phyloviz/phyloviz-web-platform/wiki/authentication#configuration).
+7. Modify the configuration files:
+   * Keycloak client secret - After the last step, following the keycloak configuration tutorial, the client secret is already configured in the correct files.
+   * AWS S3 credentials (You need to create an s3 bucket):
+      1. In `src/backend/microservices/shared/src/main/resources/application-shared.yml`:
+         ```yaml
+         s3:
+           access-key-id: AKIAIOSFODNN7EXAMPLE
+           secret-access-key: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+           bucket: phyloviz-web-platform
+           region: eu-west-3
+           endpoint: https://s3.eu-west-3.amazonaws.com
+         ```
+      2. In `src/backend/tools/aws_credentials`:
+         ```
+         [default]
+         aws_access_key_id = AKIAIOSFODNN7EXAMPLE
+         aws_secret_access_key = wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+         ```
+   
+8. `./start.sh`
+9. Open localhost:8083, and follow the demo (https://www.youtube.com/watch?v=761A27KgHIY).
+
+   * Make sure to register before sign in.
+   * As a demonstration, you can use the typing and isolate data files present in the `data` folder.
 
 By following this deployment process, you will be able to set up and run our application in a production environment successfully. Make sure to carefully execute each step and address any configuration requirements specific to your deployment environment.
 
