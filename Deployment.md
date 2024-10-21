@@ -7,20 +7,20 @@ Before proceeding with the deployment, ensure that you have the following prereq
 
 - Have Docker installed and running on your system.
 - Clone the PHYLOViZ Web Platform repository \cite{a2023_phyloviz}.
-- Clone the FLOWViZ repository, configure and deploy it following their provided tutorial.
-- Clone the PhyloDB repository, configure and deploy it following their provided tutorial.
 - Set up S3 buckets and ensure the file repository is functional.
 
 ## Deployment Steps
 Follow the steps below to deploy the application in a production environment:
 
-1. Run docker compose up keycloak -d
-1. Start with the configuration of the access management system (Keycloak) as described in the section [Authentication > Configuration](https://github.com/phyloviz/phyloviz-web-platform/wiki/authentication#configuration).
-2. Configure the application.yml files with the appropriate settings, including the FLOWViZ, S3, and PhyloDB credentials.
-3. Ensure that the workflow templates of the application are also using the correct credentials for the respective data repositories. Tool templates should also be configured with the correct registry IP and network specific configurations.
-4. Build the microservices.
-5. Run "npm run build" in src/frontend.
-6. Launch the Docker containers for the PHYLOViZ Web Platform using the docker-compose.yml file.
+1. cd scripts
+2. ./phylodb_setup.sh
+3. ./flowviz_setup.sh (don't forget to do the manual steps that flowviz_setup.sh demands during execution
+4. cd ..
+4. Run docker compose up keycloak -d
+5. Start with the configuration of the access management system (Keycloak) as described in the section [Authentication > Configuration](https://github.com/phyloviz/phyloviz-web-platform/wiki/authentication#configuration).
+6. Configure the application.yml files with the the client secret from keycloak tutorial and AWS S3 (You need to create an s3 bucket).
+7. ./start.sh
+9. Launch the Docker containers for the PHYLOViZ Web Platform using the docker-compose.yml file.
 
 By following this deployment process, you will be able to set up and run our application in a production environment successfully. Make sure to carefully execute each step and address any configuration requirements specific to your deployment environment.
 
