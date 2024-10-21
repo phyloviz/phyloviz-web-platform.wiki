@@ -7,9 +7,9 @@ Welcome to the Deployment Guide for the PHYLOViZ Web Platform! This guide will p
 Before proceeding with the deployment, **ensure** that you have the following prerequisites in place.
 
 - ⚠️ **Operating System Requirements:**
-  - Primary support: Ubuntu 24.04 (**only version confirmed to work 100%**)
+  - Primary support: Ubuntu 24.04 (⚠️ **only version confirmed to work 100%** ⚠️)
   - Minimum requirement: Ubuntu 22.04
-  - Windows support❗⚠️ ***[NOT working]*** ⚠️❗: Available through [WSL](https://ubuntu.com/desktop/wsl) (use the `wsl` branch) - scripts and commands must be executed entirely through a WSL terminal
+  - Windows support ❌ ***[NOT working]*** ❌: Available through [WSL](https://ubuntu.com/desktop/wsl) (use the `wsl` branch) - scripts and commands must be executed entirely through a WSL terminal
 
 - **Required Software:**
   - [Docker](https://www.docker.com/) (installed and running)
@@ -30,10 +30,10 @@ First, clone the PHYLOViZ Web Platform repository:
 ```bash
 git clone https://github.com/phyloviz/phyloviz-web-platform.git
 ```
-If using `wsl` branch:
-```bash
-git clone --branch wsl https://github.com/phyloviz/phyloviz-web-platform.git
-```
+~~If using `wsl` branch~~ ❌ ***[NOT working]*** ❌:
+
+~~```bash git clone --branch wsl https://github.com/phyloviz/phyloviz-web-platform.git```~~
+
 
 Then, inside the repository (e.g. `cd phyloviz-web-platform`), follow the steps below to deploy the application in a production environment:
 
@@ -41,7 +41,7 @@ Then, inside the repository (e.g. `cd phyloviz-web-platform`), follow the steps 
 2. `./phylodb_setup.sh`
 
     *We are using the PhyloDB fork: https://github.com/devandrepascoa/phyloDB.git*
-3. `./flowviz_setup.sh` (don't forget to do the [manual steps](https://github.com/devandrepascoa/FLOWViZ?tab=readme-ov-file#manual-setup) [[wsl version](https://github.com/devandrepascoa/FLOWViZ/tree/wsl?tab=readme-ov-file#manual-setup)] that flowviz_setup.sh demands during execution)
+3. `./flowviz_setup.sh` (don't forget to do the [manual steps](https://github.com/devandrepascoa/FLOWViZ?tab=readme-ov-file#manual-setup) [~~[wsl version](https://github.com/devandrepascoa/FLOWViZ/tree/wsl?tab=readme-ov-file#manual-setup)~~] that flowviz_setup.sh demands during execution)
 
    *We are using the FLOWViZ fork: https://github.com/devandrepascoa/FLOWViZ.git*
 4. Go to the repository's root folder (where a `docker-compose-yml` is located).
@@ -49,7 +49,7 @@ Then, inside the repository (e.g. `cd phyloviz-web-platform`), follow the steps 
 6. Start with the configuration of the access management system (Keycloak) as described in the section [Authentication > Configuration](https://github.com/phyloviz/phyloviz-web-platform/wiki/authentication#configuration).
 7. Modify the configuration files:
    * Keycloak client secret - After the last step, following the keycloak configuration tutorial, the client secret is already configured in the correct files.
-   * AWS S3 credentials (You need to create an s3 bucket):
+   * AWS S3 credentials (a [prerequisite](#prerequisites) was to have an s3-compatible bucket available):
       1. In `src/backend/microservices/shared/src/main/resources/application-shared.yml`:
          ```yaml
          s3:
