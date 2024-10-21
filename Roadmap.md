@@ -4,19 +4,19 @@ Welcome to the Roadmap page of the PHYLOViZ Web Platform! This page provides an 
 
 ## Current Release
 
-### Version Beta
+### Version 1.0.0
 
-The current release, Beta version, introduces the following features:
+The current release introduces the following features:
 
 - Computation of distance matrices: Calculate genetic or epidemiological distances between samples.
 - Phylogenetic tree construction: Generate phylogenetic trees based on the provided data.
 - Tree visualization: Visualize phylogenetic trees using the force-directed layout.
 
-## Upcoming Release
+## Upcoming Releases
 
-### Version 1.0.0
+***Phyloviz Web Platform is going to be extended by some new contributors starting late 2024.***
 
-The upcoming release, Version 1.0.0, is the first official release of the PHYLOViZ Web Platform. It will include the following enhancements and new features:
+The upcoming release might include the following enhancements and new features:
 
 - Expanded tree visualization: Introduce additional layout options for visualizing phylogenetic trees.
 - Improved data exploration.
