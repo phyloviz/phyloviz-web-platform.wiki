@@ -7,25 +7,22 @@ Welcome to the Deployment Guide for the PHYLOViZ Web Platform! This guide will p
 Before proceeding with the deployment, **ensure** that you have the following prerequisites in place.
 
 - ⚠️ **Operating System Requirements:**
-  - Primary support: Ubuntu 24.04 (only version confirmed to work 100%)
+  - Primary support: Ubuntu 24.04 (**only version confirmed to work 100%**)
   - Minimum requirement: Ubuntu 22.04
-  - Windows support: Available through [WSL](https://ubuntu.com/desktop/wsl) (use the `wsl` branch) - scripts and commands must be executed entirely through a WSL terminal
+  - Windows support❗⚠️ ***[NOT working]*** ⚠️❗: Available through [WSL](https://ubuntu.com/desktop/wsl) (use the `wsl` branch) - scripts and commands must be executed entirely through a WSL terminal
 
 - **Required Software:**
   - [Docker](https://www.docker.com/) (installed and running)
   
-- **Storage Configuration:**
-  - S3-compatible storage with access credentials
-  - Example configuration (application-shared.yml):
-    ```
-    s3:
-      access-key-id: AKIAIOSFODNN7EXAMPLE
-      secret-access-key: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
-      bucket: phyloviz-web-platform
-      region: eu-west-3
-      endpoint: https://s3.eu-west-3.amazonaws.com
-    ```
-    Note: We use AWS S3 directly, but any S3-compatible storage that supports access via key ID and secret access key will work.
+- **Storage Requirements:**
+  - An accessible S3-compatible storage bucket
+    - We've tested with AWS S3, but any S3-compatible storage service will work
+    - You'll need the following credentials and information to later set up in some configuration files:
+      - Access key ID (e.g., `AKIAIOSFODNN7EXAMPLE`)
+      - Secret access key (e.g., `wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY`)
+      - Bucket name (e.g., `phyloviz-web-platform`)
+      - Region (e.g., `eu-west-3`)
+      - Endpoint URL (e.g., `https://s3.eu-west-3.amazonaws.com`)
 
 ## Deployment Steps
 
