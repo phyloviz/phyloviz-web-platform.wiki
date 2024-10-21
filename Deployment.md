@@ -14,7 +14,7 @@ Before proceeding with the deployment, ensure that you have the following prereq
 ## Deployment Steps
 Follow the steps below to deploy the application in a production environment:
 
-1. Run docker compose up keycloak
+1. Run docker compose up keycloak -d
 1. Start with the configuration of the access management system (Keycloak) as described in the section [Authentication > Configuration](https://github.com/phyloviz/phyloviz-web-platform/wiki/authentication#configuration).
 2. Configure the application.yml files with the appropriate settings, including the FLOWViZ, S3, and PhyloDB credentials.
 3. Ensure that the workflow templates of the application are also using the correct credentials for the respective data repositories. Tool templates should also be configured with the correct registry IP and network specific configurations.
