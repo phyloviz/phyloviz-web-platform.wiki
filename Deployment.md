@@ -20,7 +20,7 @@ Follow the steps below to deploy the application in a production environment:
 5. Start with the configuration of the access management system (Keycloak) as described in the section [Authentication > Configuration](https://github.com/phyloviz/phyloviz-web-platform/wiki/authentication#configuration).
 6. Configure the application.yml files with the the client secret from keycloak tutorial and AWS S3 (You need to create an s3 bucket).
 7. ./start.sh
-9. Launch the Docker containers for the PHYLOViZ Web Platform using the docker-compose.yml file.
+9. Open localhost:8083, and follow the demo (https://www.youtube.com/watch?v=761A27KgHIY), make sure to register before sign in, and use the typing and isolate data present in the data folder.
 
 By following this deployment process, you will be able to set up and run our application in a production environment successfully. Make sure to carefully execute each step and address any configuration requirements specific to your deployment environment.
 
