@@ -57,7 +57,28 @@ To configure the authentication components, follow these steps:
 
 ### Configure the Spring Gateway and Microservices:
 
-1. Open the "application.yml" file in "shared" folder and the gateway, and replace the client-secret property with the "Secret" from the Keycloak client.
+Replace the `client-secret` with your Keycloak client Secret from your clipboard after keycloak configuration:
+
+1. In `src/backend/microservices/shared/src/main/resources/application-shared.yml`:
+   ```yaml
+   spring:
+     security:
+       oauth2:
+         resourceserver:
+           opaquetoken:
+             client-secret: YOUR_CLIENT_SECRET_HERE
+   ```
+
+2. In `src/backend/microservices/gateway/src/main/resources/application.yml`:
+   ```yaml
+   spring:
+     security:
+       oauth2:
+         client:
+           registration:
+             phyloviz-web-platform-client:
+               client-secret: YOUR_CLIENT_SECRET_HERE
+   ```
 
 By following these configuration steps, you will ensure the proper setup of the Keycloak server, Spring Cloud Gateway, and microservices for authentication within the PHYLOViZ Web Platform.
 
