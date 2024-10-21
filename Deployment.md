@@ -12,11 +12,11 @@ Before proceeding with the deployment, ensure that you have the following prereq
 ## Deployment Steps
 Follow the steps below to deploy the application in a production environment:
 
-1. cd scripts
+1. `cd scripts`
 2. ./phylodb_setup.sh
 3. ./flowviz_setup.sh (don't forget to do the manual steps that flowviz_setup.sh demands during execution
 4. cd ..
-4. Run docker compose up keycloak -d
+4. docker compose up keycloak -d
 5. Start with the configuration of the access management system (Keycloak) as described in the section [Authentication > Configuration](https://github.com/phyloviz/phyloviz-web-platform/wiki/authentication#configuration).
 6. Configure the application.yml files with the the client secret from keycloak tutorial and AWS S3 (You need to create an s3 bucket).
 7. ./start.sh
