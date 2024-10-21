@@ -44,7 +44,7 @@ Then, inside the repository (e.g. `cd phyloviz-web-platform`), follow the steps 
 2. `./phylodb_setup.sh`
 
     *We are using the PhyloDB fork: https://github.com/devandrepascoa/phyloDB.git*
-3. `./flowviz_setup.sh` (don't forget to do the [manual steps](https://github.com/devandrepascoa/FLOWViZ?tab=readme-ov-file#manual-setup) [[wsl version](https://github.com/devandrepascoa/FLOWViZ/tree/wsl?tab=readme-ov-file#manual-setup) that flowviz_setup.sh demands during execution)
+3. `./flowviz_setup.sh` (don't forget to do the [manual steps](https://github.com/devandrepascoa/FLOWViZ?tab=readme-ov-file#manual-setup) [[wsl version](https://github.com/devandrepascoa/FLOWViZ/tree/wsl?tab=readme-ov-file#manual-setup)] that flowviz_setup.sh demands during execution)
 
    *We are using the FLOWViZ fork: https://github.com/devandrepascoa/FLOWViZ.git*
 4. Go to the repository's root folder (where a `docker-compose-yml` is located).
